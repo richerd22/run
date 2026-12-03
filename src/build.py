@@ -76,6 +76,7 @@ DATASETS = [
      "kick": "The laminate", "head": "{n} jobs on the road", "note": "Pay as reported by the source, with year. It varies widely.", "chip": "",
      "name": "role", "sub": ["also"], "cols": [("What they do", "does"), ("Pay as reported", "pay")], "ph": "tour manager, FOH, backline...", "more": ("crew", "the crew chapter")},
 ]
+LABELS = {"deals": "deal types", "visas": "visas", "crew": "crew jobs"}
 for d in DATASETS:
     d["rows"] = jl(d["glob"])
 PARTS = {}
@@ -404,7 +405,7 @@ def section_page(i, s):
 def hub():
     t = seo.get("title", f"{NAME}: how touring works")
     d = seo.get("description", "")
-    stats = (f'<p class="stats"><b>{WORDS:,}</b> words · <b>{len(sections)}</b> sections · <b>{len(nsrc)}</b> sources' + "".join(f' · <b>{len(d["rows"])}</b> {d["key"]}' for d in DATASETS if d["rows"]) + f' · updated {UPDATED}</p>')
+    stats = (f'<p class="stats"><b>{WORDS:,}</b> words · <b>{len(sections)}</b> sections · <b>{len(nsrc)}</b> sources' + "".join(f' · <b>{len(d["rows"])}</b> {LABELS[d["key"]]}' for d in DATASETS if d["rows"]) + f' · updated {UPDATED}</p>')
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE + "/", "description": d, "inLanguage": "en",
            "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}},
           article_ld(t, d, "/")] + ([faq_ld(seo["faq"])] if seo.get("faq") else [])
