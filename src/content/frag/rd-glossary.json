@@ -1,0 +1,110 @@
+[
+ {
+  "term": "Entertainer coach",
+  "definition": "A tour bus rented to bands by the day, typically billed with a mileage charge plus the driver's costs and a generator; also called a sleeper bus.",
+  "section": "road",
+  "source_url": "https://www.bandago.com/guides/touring-van-vs-rv-bus/"
+ },
+ {
+  "term": "Deadhead",
+  "definition": "The charge for moving a tour bus empty from its base to the start of a tour and back.",
+  "section": "road",
+  "source_url": "https://www.bandago.com/guides/touring-van-vs-rv-bus/"
+ },
+ {
+  "term": "Day room",
+  "definition": "A hotel room booked so the bus driver can sleep during the day after an overnight drive.",
+  "section": "road",
+  "source_url": "https://stereogum.com/2497822/los-campesinos-break-down-what-it-actually-costs-to-tour-north-america/news"
+ },
+ {
+  "term": "Hours of service",
+  "definition": "US federal limits on how long a commercial driver may drive and be on duty; for passenger carriers, 10 hours of driving after 8 hours off.",
+  "section": "road",
+  "source_url": "https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations"
+ },
+ {
+  "term": "Fly date",
+  "definition": "A show the act flies to with a minimal rig, playing on rented or promoter-supplied backline.",
+  "section": "road",
+  "source_url": "https://www.premierguitar.com/features/artist-features/backline-gear-for-the-pros"
+ },
+ {
+  "term": "Backline",
+  "definition": "The amps, speaker cabinets and drums on stage behind the band.",
+  "section": "road",
+  "source_url": "https://www.premierguitar.com/features/artist-features/backline-gear-for-the-pros"
+ },
+ {
+  "term": "Per diem",
+  "definition": "A daily cash allowance for food and incidentals on the road.",
+  "section": "road",
+  "source_url": "https://www.local802afm.org/allegro/articles/on-the-road/"
+ },
+ {
+  "term": "ATA Carnet",
+  "definition": "A customs document for moving equipment temporarily across borders.",
+  "section": "road",
+  "source_url": "https://www.parliament.scot/-/media/files/committees/constitution-europe-external-affairs-and-culture-committee/musicians-union-written-submission-and-report.pdf"
+ },
+ {
+  "term": "Non-appearance insurance",
+  "definition": "Cover for lost income when a show is missed, postponed, abandoned or rescheduled because the artist cannot perform or another listed peril occurs.",
+  "section": "road",
+  "source_url": "https://www.insurancejournal.com/magazines/mag-features/2023/04/03/714319.htm"
+ },
+ {
+  "term": "Advance",
+  "definition": "Confirming every detail of a show with the promoter or venue before the day: times, parking, tech, hospitality, guest list and merch terms.",
+  "section": "crew",
+  "source_url": "https://exclaim.ca/music/article/herding_cats-_art_of_tour_management"
+ },
+ {
+  "term": "Day sheet",
+  "definition": "The one-page schedule for a single show day: venue, address, doors, set times, changeovers, curfew and Wi-Fi.",
+  "section": "crew",
+  "source_url": "https://soundgirls.org/tour-manager-cheat-sheet/"
+ },
+ {
+  "term": "Tour book",
+  "definition": "The tour manager's master file of contacts for every promoter, venue and hotel on the run.",
+  "section": "crew",
+  "source_url": "https://exclaim.ca/music/article/herding_cats-_art_of_tour_management"
+ },
+ {
+  "term": "Call",
+  "definition": "A scheduled block of local stagehand labor, such as a first call for load-in and a second call for soundcheck.",
+  "section": "crew",
+  "source_url": "https://www.nps.gov/wotr/learn/historyculture/a-day-in-the-life-at-wolf-trap.htm"
+ },
+ {
+  "term": "Load-in and load-out",
+  "definition": "Unloading and building the show before soundcheck, and striking and packing it after.",
+  "section": "crew",
+  "source_url": "https://www.nps.gov/wotr/learn/historyculture/a-day-in-the-life-at-wolf-trap.htm"
+ },
+ {
+  "term": "Line check",
+  "definition": "Testing every input on stage before the band soundchecks.",
+  "section": "crew",
+  "source_url": "https://www.mi.edu/in-the-know/plan-live-concert-beginners-guide-show-advance-stage-plots-load/"
+ },
+ {
+  "term": "Curfew",
+  "definition": "The hard time by which a show must end.",
+  "section": "crew",
+  "source_url": "https://soundgirls.org/tour-manager-cheat-sheet/"
+ },
+ {
+  "term": "Front of house engineer",
+  "definition": "The engineer who mixes what the audience hears.",
+  "section": "crew",
+  "source_url": "https://theconversation.com/what-roadies-actually-do-and-why-theyre-indispensable-to-live-music-232306"
+ },
+ {
+  "term": "Monitor engineer",
+  "definition": "The engineer who mixes what the performers hear on stage or in-ear.",
+  "section": "crew",
+  "source_url": "https://theconversation.com/what-roadies-actually-do-and-why-theyre-indispensable-to-live-music-232306"
+ }
+]

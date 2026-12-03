@@ -1,0 +1,86 @@
+[
+ {
+  "term": "Booking agent",
+  "definition": "Represents the artist to buyers: finds dates, negotiates offers and plans the routing, paid a commission on the artist's fee.",
+  "section": "basics",
+  "source_url": "https://prism.fm/blog/event-management-software/how-event-talent-buying-works/"
+ },
+ {
+  "term": "Manager",
+  "definition": "Runs the artist's career as a whole; commission is normally 15-20% of the act's share.",
+  "section": "basics",
+  "source_url": "https://www.inkl.com/news/where-concert-ticket-money-goes-who-s-getting-rich-off-live-music-s-golden-age"
+ },
+ {
+  "term": "Promoter",
+  "definition": "The party that takes the financial risk of a show: pays the guarantee and costs, keeps the profit or absorbs the loss.",
+  "section": "basics",
+  "source_url": "https://prism.fm/blog/event-management-software/how-event-talent-buying-works/"
+ },
+ {
+  "term": "Talent buyer",
+  "definition": "The person who fills a venue's or festival's calendar; may or may not carry the risk on a given show.",
+  "section": "basics",
+  "source_url": "https://prism.fm/blog/event-management-software/how-event-talent-buying-works/"
+ },
+ {
+  "term": "Routing",
+  "definition": "The order of cities and dates on a tour, planned by the booking agent.",
+  "section": "basics",
+  "source_url": "https://prism.fm/blog/event-management-software/how-event-talent-buying-works/"
+ },
+ {
+  "term": "Hold",
+  "definition": "An informal reservation of a date at a venue before any contract exists.",
+  "section": "basics",
+  "source_url": "https://prism.fm/blog/event-management-software/how-event-talent-buying-works/"
+ },
+ {
+  "term": "First hold / second hold",
+  "definition": "Ranked holds on the same date; the higher hold gets priority.",
+  "section": "basics",
+  "source_url": "https://prism.fm/blog/event-management-software/how-event-talent-buying-works/"
+ },
+ {
+  "term": "Challenge",
+  "definition": "A venue's move when a competing offer arrives for a held date: the first-hold act gets a deadline to confirm or release it.",
+  "section": "basics",
+  "source_url": "https://www.daysheets.com/glossary/holds-touring"
+ },
+ {
+  "term": "Confirm",
+  "definition": "A hold that has become a booked show because both sides signed.",
+  "section": "basics",
+  "source_url": "https://prism.fm/blog/event-management-software/how-event-talent-buying-works/"
+ },
+ {
+  "term": "Offer",
+  "definition": "The buyer's formal proposal to the agent: a guarantee or split, production terms and special provisions.",
+  "section": "basics",
+  "source_url": "https://prism.fm/blog/event-management-software/how-event-talent-buying-works/"
+ },
+ {
+  "term": "Radius clause",
+  "definition": "A contract term barring an artist from playing within a set distance of a show or festival for a set time before or after it.",
+  "section": "basics",
+  "source_url": "https://news.pollstar.com/2018/04/23/are-festivals-going-too-far-in-their-radius-clauses/"
+ },
+ {
+  "term": "60% house",
+  "definition": "A promoter planning assumption that 40% of tickets will go unsold.",
+  "section": "basics",
+  "source_url": "https://us.sagepub.com/sites/default/files/upm-assets/101854_book_item_101854.pdf"
+ },
+ {
+  "term": "Talent agency licence",
+  "definition": "In California, the licence anyone who arranges employment for an artist must hold: $225 a year plus a $25 filing fee.",
+  "section": "basics",
+  "source_url": "https://dir.ca.gov/dlse/Talent%20Agency_License_and_Fee-Related_Talent_Services.htm"
+ },
+ {
+  "term": "Adjusted operating income (AOI)",
+  "definition": "The profit measure Live Nation reports by segment; Concerts posted $687.1 million of it in 2025 on $20.9 billion of revenue.",
+  "section": "basics",
+  "source_url": "https://news.livenationentertainment.com/news/live-nation-entertainment-full-year-and-fourth-quarter-2025-results"
+ }
+]

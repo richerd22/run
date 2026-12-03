@@ -1,0 +1,107 @@
+[
+ {
+  "role": "Tour manager",
+  "also": "TM",
+  "does": "Middle man between artist, crew and promoter: flights, hotels, food, crises, the tour book and the nightly settlement.",
+  "pay": "$4,000 for four weeks as combined TM and FOH (2015, US club van tour budget)",
+  "source_url": "https://www.inkl.com/news/how-to-put-on-a-mega-gig-the-tour-manager-s-story"
+ },
+ {
+  "role": "Tour manager and driver (entry level)",
+  "also": "",
+  "does": "Runs the tour and drives the van on a small run.",
+  "pay": "$500 a week with lodging, no per diem, five weeks and 25 shows (2025, US job posting quoted by Mix)",
+  "source_url": "https://www.mixonline.com/blog/mix-live-blog-dont-sell-yourself-short"
+ },
+ {
+  "role": "Production manager",
+  "also": "PM",
+  "does": "Delivers the physical show: plans it with the band and runs the build and teardown schedule.",
+  "pay": "",
+  "source_url": "https://www.inkl.com/news/how-to-put-on-a-mega-gig-the-production-manager-s-story"
+ },
+ {
+  "role": "Front of house engineer",
+  "also": "FOH",
+  "does": "Mixes what the audience hears from a desk in the room.",
+  "pay": "$4,000 for four weeks, combined with TM (2015, US club van tour budget)",
+  "source_url": "https://theconversation.com/what-roadies-actually-do-and-why-theyre-indispensable-to-live-music-232306"
+ },
+ {
+  "role": "Monitor engineer",
+  "also": "",
+  "does": "Mixes what the performers hear, from the side of the stage.",
+  "pay": "",
+  "source_url": "https://theconversation.com/what-roadies-actually-do-and-why-theyre-indispensable-to-live-music-232306"
+ },
+ {
+  "role": "Sound technician (UK freelance)",
+  "also": "",
+  "does": "Sound crew on a touring production or at a venue.",
+  "pay": "GBP 400 asked, GBP 350 professional minimum a day for touring work (2025/26, Bectu London Live Events Network guidance, not binding on employers)",
+  "source_url": "https://union.bectu.org.uk/asset/F71178B0%2D9C4D%2D4C64%2DB91F68BAC12D5E04/"
+ },
+ {
+  "role": "Lighting technician",
+  "also": "LD (lighting designer)",
+  "does": "Looks after and runs the show's lighting.",
+  "pay": "GBP 425 asked, GBP 325 professional minimum a day for touring work (2025/26, Bectu London Live Events Network guidance, not binding on employers)",
+  "source_url": "https://union.bectu.org.uk/asset/F71178B0%2D9C4D%2D4C64%2DB91F68BAC12D5E04/"
+ },
+ {
+  "role": "Guitar tech",
+  "also": "backline tech, instrument tech",
+  "does": "Keeps the band's guitars and amps set up, tuned and working.",
+  "pay": "About $200,000 in a good year, one veteran (2015, US, reported citing WSJ and CBS; old figure)",
+  "source_url": "https://musicrow.com/2015/03/road-crew-key-to-touring-success/"
+ },
+ {
+  "role": "Drum tech",
+  "also": "backline tech, instrument tech",
+  "does": "Maintains, tunes and sets up the drum kit, helps during the show and packs it for transport.",
+  "pay": "",
+  "source_url": "https://www.berklee.edu/careers/roles/concert-technician"
+ },
+ {
+  "role": "Stage manager",
+  "also": "",
+  "does": "Runs the stage for the production.",
+  "pay": "\"Almost six figures\", one country tour stage manager (2015, US; old figure)",
+  "source_url": "https://musicrow.com/2015/03/road-crew-key-to-touring-success/"
+ },
+ {
+  "role": "Stage tech",
+  "also": "",
+  "does": "A general stage hand in the touring party, listed in a 2015 club van tour budget.",
+  "pay": "$1,800 for four weeks (2015, US club van tour budget)",
+  "source_url": "https://www.altpress.com/?p=36146"
+ },
+ {
+  "role": "Merch seller",
+  "also": "merch staff",
+  "does": "Runs the merch table; where the venue takes a cut, stock is counted in before the show and out after.",
+  "pay": "$2,600 for four weeks (2015, US club van tour budget)",
+  "source_url": "https://www.altpress.com/?p=36146"
+ },
+ {
+  "role": "Van driver",
+  "also": "",
+  "does": "Drives the touring party's van.",
+  "pay": "$2,400 for four weeks (2015, US club van tour budget)",
+  "source_url": "https://www.altpress.com/?p=36146"
+ },
+ {
+  "role": "Bus driver",
+  "also": "coach driver",
+  "does": "Drives the sleeper bus overnight, limited in the US to 10 hours of driving after 8 hours off.",
+  "pay": "$400 a day plus $60 per diem and tip (2026, US, van rental company's estimate)",
+  "source_url": "https://www.bandago.com/guides/touring-van-vs-rv-bus/"
+ },
+ {
+  "role": "Local stagehands",
+  "also": "local crew, loaders",
+  "does": "House labor hired per call to unload trucks and build and strike the show; at one Wolf Trap show, 14 stagehands from the local union plus 4 contracted loaders.",
+  "pay": "",
+  "source_url": "https://www.nps.gov/wotr/learn/historyculture/a-day-in-the-life-at-wolf-trap.htm"
+ }
+]

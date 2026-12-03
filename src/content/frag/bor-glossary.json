@@ -1,0 +1,110 @@
+[
+ {
+  "term": "O-1B",
+  "definition": "US visa for an individual artist of extraordinary ability in the arts, read by USCIS as distinction.",
+  "section": "borders",
+  "source_url": "https://uscis.gov/o-1"
+ },
+ {
+  "term": "O-2",
+  "definition": "US visa for essential support staff whose help is an integral part of an O-1 artist's performance.",
+  "section": "borders",
+  "source_url": "https://uscis.gov/o-1"
+ },
+ {
+  "term": "P-1B",
+  "definition": "US visa for members of an entertainment group internationally recognized as outstanding for a sustained period.",
+  "section": "borders",
+  "source_url": "https://fam.state.gov/fam/09FAM/09FAM040214.html"
+ },
+ {
+  "term": "I-129",
+  "definition": "The USCIS petition a US employer or agent files for O or P workers; the artist cannot file it.",
+  "section": "borders",
+  "source_url": "https://uscis.gov/o-1"
+ },
+ {
+  "term": "Premium processing",
+  "definition": "An extra USCIS fee (Form I-907) for a faster petition decision: $2,965 per petition from March 1, 2026.",
+  "section": "borders",
+  "source_url": "https://www.federalregister.gov/documents/2026/01/12/2026-00321/adjustment-to-premium-processing-fees"
+ },
+ {
+  "term": "Consultation letter",
+  "definition": "A written advisory opinion from a union or peer group that accompanies O and P petitions.",
+  "section": "borders",
+  "source_url": "https://fam.state.gov/fam/09FAM/09FAM040214.html"
+ },
+ {
+  "term": "Certificate of sponsorship",
+  "definition": "The UK sponsor's reference a Creative Worker needs to apply or to use the concession.",
+  "section": "borders",
+  "source_url": "https://www.gov.uk/creative-worker-visa"
+ },
+ {
+  "term": "Permitted Paid Engagement",
+  "definition": "UK visitor route for invited, paid creative work of up to 30 days.",
+  "section": "borders",
+  "source_url": "https://www.gov.uk/guidance/visiting-the-uk-as-a-creative-professional-from-a-non-visa-national-country"
+ },
+ {
+  "term": "90/180 rule",
+  "definition": "No more than 90 days in the Schengen area in any 180-day period for UK passport holders.",
+  "section": "borders",
+  "source_url": "https://www.gov.uk/guidance/eu-entryexit-system"
+ },
+ {
+  "term": "Cabotage",
+  "definition": "Carrying goods between two points inside a foreign country; UK hauliers in the EU are limited.",
+  "section": "borders",
+  "source_url": "https://www.gov.uk/guidance/working-performing-and-touring-in-europe-guidance-for-musicians-and-accompanying-staff"
+ },
+ {
+  "term": "Splitter van",
+  "definition": "A vehicle carrying both passengers and goods, not subject to UK-EU cabotage limits unless it carries only goods.",
+  "section": "borders",
+  "source_url": "https://www.gov.uk/guidance/working-performing-and-touring-in-europe-guidance-for-musicians-and-accompanying-staff"
+ },
+ {
+  "term": "ATA carnet",
+  "definition": "A one-year customs document letting professional equipment cross borders temporarily without duty.",
+  "section": "borders",
+  "source_url": "https://cbp.gov/trade/programs-administration/entry-summary/ata-carnet-faqs"
+ },
+ {
+  "term": "CITES certificate",
+  "definition": "A document letting an instrument containing protected species, such as ivory, cross borders.",
+  "section": "borders",
+  "source_url": "https://www.gov.uk/guidance/working-performing-and-touring-in-europe-guidance-for-musicians-and-accompanying-staff"
+ },
+ {
+  "term": "Subclass 408",
+  "definition": "Australia's Temporary Activity visa, which covers performers and entertainers.",
+  "section": "borders",
+  "source_url": "https://immi.homeaffairs.gov.au/visas/bringing-someone/bringing-for-activities"
+ },
+ {
+  "term": "Central Withholding Agreement",
+  "definition": "An IRS agreement that withholds on estimated net income instead of 30% of gross.",
+  "section": "borders",
+  "source_url": "https://www.irs.gov/node/8982"
+ },
+ {
+  "term": "Jock tax",
+  "definition": "State or city income tax charged to nonresidents on income earned performing there.",
+  "section": "borders",
+  "source_url": "https://www.wusf.org/2023-06-13/how-the-jock-tax-eats-away-at-the-incomes-of-non-resident-athletes-and-entertainers"
+ },
+ {
+  "term": "Foreign Entertainers Unit",
+  "definition": "The HMRC office that handles UK tax withholding on non-resident performers.",
+  "section": "borders",
+  "source_url": "https://www.gov.uk/guidance/pay-tax-on-payments-to-foreign-performers"
+ },
+ {
+  "term": "Article 17",
+  "definition": "The OECD model treaty clause letting the country of performance tax performers' income.",
+  "section": "borders",
+  "source_url": "https://repub.eur.nl/pub/93061/IAEL-2016-Touring-and-Taxation-publication-June-2016.pdf"
+ }
+]

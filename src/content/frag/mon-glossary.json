@@ -1,0 +1,98 @@
+[
+ {
+  "term": "Flat guarantee",
+  "definition": "A fixed fee paid to the artist whatever the ticket sales.",
+  "section": "money",
+  "source_url": "https://www.inkl.com/news/where-concert-ticket-money-goes-who-s-getting-rich-off-live-music-s-golden-age"
+ },
+ {
+  "term": "Versus deal",
+  "definition": "A deal paying the artist the higher of a guarantee or a percentage of receipts.",
+  "section": "money",
+  "source_url": "https://prism.fm/blog/event-management-software/how-event-talent-buying-works/"
+ },
+ {
+  "term": "Door deal",
+  "definition": "A deal with no guarantee in which the artist takes a share of ticket revenue, typically 70% to 85%.",
+  "section": "money",
+  "source_url": "https://prism.fm/blog/event-management-software/how-event-talent-buying-works/"
+ },
+ {
+  "term": "Split point",
+  "definition": "The gross at which show costs plus the promoter's agreed profit are covered and the back-end split begins.",
+  "section": "money",
+  "source_url": "https://us.sagepub.com/sites/default/files/upm-assets/101854_book_item_101854.pdf"
+ },
+ {
+  "term": "Overage",
+  "definition": "The money above the split point, customarily split 85% artist and 15% promoter.",
+  "section": "money",
+  "source_url": "https://us.sagepub.com/sites/default/files/upm-assets/101854_book_item_101854.pdf"
+ },
+ {
+  "term": "85/15 split",
+  "definition": "The customary division of the back end on a percentage-after-expenses deal: 85% to the artist, 15% to the promoter.",
+  "section": "money",
+  "source_url": "https://us.sagepub.com/sites/default/files/upm-assets/101854_book_item_101854.pdf"
+ },
+ {
+  "term": "60% house",
+  "definition": "A promoter's planning assumption that 40% of tickets go unsold.",
+  "section": "money",
+  "source_url": "https://us.sagepub.com/sites/default/files/upm-assets/101854_book_item_101854.pdf"
+ },
+ {
+  "term": "Bonus",
+  "definition": "Extra pay for passing a sales level or doing more than the contract asks.",
+  "section": "money",
+  "source_url": "https://prism.fm/blog/venue-insights/concert-venue-settlement-best-practices/"
+ },
+ {
+  "term": "Settlement",
+  "definition": "The post-show accounting in which the gross, the costs and the artist's pay are agreed and paid.",
+  "section": "settlement",
+  "source_url": "https://prism.fm/blog/venue-insights/concert-venue-settlement-best-practices/"
+ },
+ {
+  "term": "Settlement sheet",
+  "definition": "The document listing the show, artist fee, expenses with receipts, gross box office receipts, bonuses and merch split.",
+  "section": "settlement",
+  "source_url": "https://prism.fm/blog/venue-insights/concert-venue-settlement-best-practices/"
+ },
+ {
+  "term": "GBOR",
+  "definition": "Gross box office receipts.",
+  "section": "settlement",
+  "source_url": "https://prism.fm/blog/venue-insights/concert-venue-settlement-best-practices/"
+ },
+ {
+  "term": "Adjusted gross potential",
+  "definition": "What a show grosses if every ticket sells, after fees and taxes.",
+  "section": "settlement",
+  "source_url": "https://www.musicradar.com/artists/shows-festivals/do-you-know-where-your-money-goes-when-you-buy-a-gig-ticket-a-new-report-breaks-it-down"
+ },
+ {
+  "term": "Facility fee",
+  "definition": "A per-ticket fee kept by the venue.",
+  "section": "settlement",
+  "source_url": "https://news.livenationentertainment.com/news/2410"
+ },
+ {
+  "term": "House expenses",
+  "definition": "A line on settlement paperwork for costs the venue charges against the show; on one reported 2025 Something Corporate show it was $50,000, the largest cost.",
+  "section": "settlement",
+  "source_url": "https://www.musicradar.com/artists/shows-festivals/do-you-know-where-your-money-goes-when-you-buy-a-gig-ticket-a-new-report-breaks-it-down"
+ },
+ {
+  "term": "Tour accountant",
+  "definition": "On bigger tours, the crew member who handles finances only, including settling the shows and the floats.",
+  "section": "settlement",
+  "source_url": "https://www.kunc.org/2011-02-03/doing-it-live-tour-manager-mike-rosenthal"
+ },
+ {
+  "term": "Stop-loss clause",
+  "definition": "A clause under which the artist's guarantee goes away if not enough tickets sell.",
+  "section": "money",
+  "source_url": "https://aristake.com/?p=1102496"
+ }
+]

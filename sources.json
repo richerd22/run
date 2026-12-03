@@ -1,0 +1,944 @@
+[
+ {
+  "n": 1,
+  "key": "bas-prism-talent",
+  "title": "Prism.fm: How Event Talent Buying Works - Venues, Promoters, and Agencies",
+  "url": "https://prism.fm/blog/event-management-software/how-event-talent-buying-works/"
+ },
+ {
+  "n": 2,
+  "key": "bas-guardian-forde",
+  "title": "The Guardian (via inkl): Where concert ticket money goes - who's getting rich off live music's golden age",
+  "url": "https://www.inkl.com/news/where-concert-ticket-money-goes-who-s-getting-rich-off-live-music-s-golden-age"
+ },
+ {
+  "n": 3,
+  "key": "bas-ln-10k",
+  "title": "SEC EDGAR: Live Nation Entertainment Form 10-K for fiscal 2025",
+  "url": "https://www.sec.gov/Archives/edgar/data/1335258/000133525826000009/lyv-20251231.htm"
+ },
+ {
+  "n": 4,
+  "key": "bas-kcrw",
+  "title": "KCRW: Agents in the Music Business (On the Beat)",
+  "url": "https://www.kcrw.com/stories/agents-in-the-music-business"
+ },
+ {
+  "n": 5,
+  "key": "bas-grammy-go",
+  "title": "Recording Academy / GRAMMY Go: An Introduction to Music Booking Agents",
+  "url": "https://go.grammy.com/music-careers/music-agent/"
+ },
+ {
+  "n": 6,
+  "key": "bas-ca-dir",
+  "title": "California Department of Industrial Relations, Labor Commissioner: Talent Agency License and Fee-Related Talent Services",
+  "url": "https://dir.ca.gov/dlse/Talent%20Agency_License_and_Fee-Related_Talent_Services.htm"
+ },
+ {
+  "n": 7,
+  "key": "bas-ny-gbl185",
+  "title": "New York State Senate: General Business Law Section 185 - Fees (employment agencies)",
+  "url": "https://www.nysenate.gov/legislation/laws/GBS/185"
+ },
+ {
+  "n": 8,
+  "key": "bas-sage",
+  "title": "SAGE Publications: Chapter 16, Concert Promotion and Production (textbook excerpt, 2020)",
+  "url": "https://us.sagepub.com/sites/default/files/upm-assets/101854_book_item_101854.pdf"
+ },
+ {
+  "n": 9,
+  "key": "bas-musicradar",
+  "title": "MusicRadar: Do you know where your money goes when you buy a gig ticket? A new report breaks it down",
+  "url": "https://www.musicradar.com/artists/shows-festivals/do-you-know-where-your-money-goes-when-you-buy-a-gig-ticket-a-new-report-breaks-it-down"
+ },
+ {
+  "n": 10,
+  "key": "bas-guardian-2025",
+  "title": "The Guardian (via Yahoo UK): The gig economy - ticket inflation is getting worse, so where does all the money go?",
+  "url": "https://uk.style.yahoo.com/gig-economy-ticket-inflation-getting-100044391.html"
+ },
+ {
+  "n": 11,
+  "key": "bas-npr-2011",
+  "title": "NPR: The Concert Ticket Food Chain - Where Your Money Goes",
+  "url": "https://www.npr.org/sections/therecord/2011/04/07/134851302/the-concert-ticket-food-chain-where-your-money-goes"
+ },
+ {
+  "n": 12,
+  "key": "bas-ln-truth",
+  "title": "Live Nation Entertainment: The Truth About Ticket Prices",
+  "url": "https://news.livenationentertainment.com/news/2410"
+ },
+ {
+  "n": 13,
+  "key": "bas-ln-fy25",
+  "title": "Live Nation Entertainment: Full Year And Fourth Quarter 2025 Results",
+  "url": "https://news.livenationentertainment.com/news/live-nation-entertainment-full-year-and-fourth-quarter-2025-results"
+ },
+ {
+  "n": 14,
+  "key": "bas-daysheets",
+  "title": "Daysheets: Holds (touring glossary)",
+  "url": "https://www.daysheets.com/glossary/holds-touring"
+ },
+ {
+  "n": 15,
+  "key": "bas-pollstar-radius",
+  "title": "Pollstar: Are Festivals Going Too Far In Their Radius Clauses?",
+  "url": "https://news.pollstar.com/2018/04/23/are-festivals-going-too-far-in-their-radius-clauses/"
+ },
+ {
+  "n": 16,
+  "key": "bas-rs-coachella",
+  "title": "Rolling Stone: Coachella Bans Artists From Playing Half the Festivals Competing With Coachella",
+  "url": "https://www.rollingstone.com/pro/news/coachella-bans-artists-from-playing-half-the-festivals-competing-with-coachella-666103/"
+ },
+ {
+  "n": 17,
+  "key": "bas-prism-settle",
+  "title": "Prism.fm: Concert Venue Settlement Best Practices",
+  "url": "https://prism.fm/blog/venue-insights/concert-venue-settlement-best-practices/"
+ },
+ {
+  "n": 18,
+  "key": "bas-ln-10q",
+  "title": "SEC EDGAR: Live Nation Entertainment Form 10-Q for the quarter ended September 30, 2026",
+  "url": "https://www.sec.gov/Archives/edgar/data/1335258/000133525826000053/lyv-20260930.htm"
+ },
+ {
+  "n": 19,
+  "key": "bas-thewrap-doj",
+  "title": "TheWrap: Live Nation Settlement With DOJ Means Ticketmaster Stays Intact",
+  "url": "https://www.thewrap.com/creative-content/music/live-nation-ticketmaster-settlement-explained-whats-next"
+ },
+ {
+  "n": 20,
+  "key": "bas-bloomberg-doj",
+  "title": "Bloomberg Law: Live Nation Gets to Keep Ticketmaster in Surprise DOJ Settlement",
+  "url": "https://news.bloomberglaw.com/antitrust/live-nation-reaches-doj-settlement-in-antitrust-case"
+ },
+ {
+  "n": 21,
+  "key": "bas-thewrap-verdict",
+  "title": "TheWrap: Live Nation and Ticketmaster Operated as a Monopoly, Jury Finds in States' Landmark Antitrust Case",
+  "url": "https://www.thewrap.com/industry-news/public-policy-legal/live-nation-liable-monopoly-federal-jury-states-antitrust-case/"
+ },
+ {
+  "n": 22,
+  "key": "mon-herstand",
+  "title": "Ari's Take: What the Touring Landscape Looks like Post Pandemic",
+  "url": "https://aristake.com/?p=1102496"
+ },
+ {
+  "n": 23,
+  "key": "mon-sxsw",
+  "title": "SXSW: Live Performance Agreements (2018 panel outline)",
+  "url": "https://www.sxsw.com/wp-content/uploads/2018/03/2.-LIVE-PERFORMANCE-AGREEMENTS-2018.pdf"
+ },
+ {
+  "n": 24,
+  "key": "mon-npr-rosenthal",
+  "title": "NPR (via KUNC): Doing It Live: Tour Manager Mike Rosenthal",
+  "url": "https://www.kunc.org/2011-02-03/doing-it-live-tour-manager-mike-rosenthal"
+ },
+ {
+  "n": 25,
+  "key": "mon-mvt",
+  "title": "Music Venue Trust: Annual Report 2025 Warns Grassroots Sector Remains 'Financially Fragile'",
+  "url": "https://www.musicvenuetrust.com/2026/01/music-venue-trust-annual-report-2025/"
+ },
+ {
+  "n": 26,
+  "key": "mon-pollstar-ye",
+  "title": "Pollstar: 2025 Year End Business Analysis: A Return To Earth",
+  "url": "http://news.pollstar.com/2025/12/23/year-end-business-analysis-a-return-to-earth-2025-grosses-ticket-sales-drop-averages-increase-beyonce-oasis-coldplay-have-top-tours-venues-stadiums-rock/"
+ },
+ {
+  "n": 27,
+  "key": "mon-pollstar-waddell",
+  "title": "Pollstar: A Helluva Year: End Talking Top Tours, Small Venues",
+  "url": "https://news.pollstar.com/2025/12/14/a-helluva-year-end-talking-top-tours-small-venues/"
+ },
+ {
+  "n": 28,
+  "key": "rd-bandago",
+  "title": "Bandago: Why Most Band Tours Choose Vans (Not RVs or Tour Buses)",
+  "url": "https://www.bandago.com/guides/touring-van-vs-rv-bus/"
+ },
+ {
+  "n": 29,
+  "key": "rd-altpress-metal",
+  "title": "Alternative Press: A look at what a mid-level metal band can expect to make on a 30-day tour (2015 budget)",
+  "url": "https://www.altpress.com/?p=36146"
+ },
+ {
+  "n": 30,
+  "key": "rd-stereogum-lc",
+  "title": "Stereogum (Gareth David): Los Campesinos! break down what it actually costs to tour North America",
+  "url": "https://stereogum.com/2497822/los-campesinos-break-down-what-it-actually-costs-to-tour-north-america/news"
+ },
+ {
+  "n": 31,
+  "key": "rd-jalopnik-bus",
+  "title": "Jalopnik (Owen Bellwood): How The World Ran Out Of Tour Buses (2023-03-02)",
+  "url": "https://jalopnik.com/concert-touring-musicians-cant-find-tour-buses-rvs-1850122740"
+ },
+ {
+  "n": 32,
+  "key": "rd-musicradar",
+  "title": "MusicRadar (Will Groves): Live music in crisis, part 232: Now tour bus price hikes are blamed for cancelled tours",
+  "url": "https://musicradar.com/news/live-music-in-crisis-part-232-now-tour-bus-price-hikes-are-blamed-for-cancelled-tours"
+ },
+ {
+  "n": 33,
+  "key": "rd-louder-a7x",
+  "title": "Louder (Stef Lach): Buses for upcoming Avenged Sevenfold tour will cost $2million more than pre-Covid",
+  "url": "https://www.loudersound.com/news/buses-for-upcoming-avenged-sevenfold-tour-will-cost-dollar2million-more-than-pre-covid"
+ },
+ {
+  "n": 34,
+  "key": "rd-pollstar-2022",
+  "title": "Pollstar: Money For Nothing: Live's Back ... And So's Inflation",
+  "url": "https://news.pollstar.com/2022/05/12/money-for-nothing-lives-back-and-sos-inflation/"
+ },
+ {
+  "n": 35,
+  "key": "rd-pollstar-freight",
+  "title": "Pollstar: Keep Truckin' Along: Freight Gets Its Groove Back (Transportation Special)",
+  "url": "https://news.pollstar.com/2023/03/16/keep-truckin-along-freight-gets-its-groove-back/"
+ },
+ {
+  "n": 36,
+  "key": "rd-billboard-ca",
+  "title": "Billboard Canada (David Farrell): Higher costs will impact acts, venues and promoters",
+  "url": "https://ca.billboard.com/fyi/higher-costs-will-impact-acts-venues-and-promoters"
+ },
+ {
+  "n": 37,
+  "key": "rd-rollingstone-sxsw",
+  "title": "Rolling Stone: Why it's Harder Than Ever to Be a Young Band on the Road (2022-04-15)",
+  "url": "https://www.rollingstone.com/music/music-features/young-bands-tour-sxsw-covid-1338096"
+ },
+ {
+  "n": 38,
+  "key": "rd-cbc",
+  "title": "CBC News (Jenna Benchetrit): Can musicians keep their shows on the road?",
+  "url": "https://www.cbc.ca/1.6649617"
+ },
+ {
+  "n": 39,
+  "key": "rd-fmcsa-summary",
+  "title": "FMCSA: Summary of Hours of Service Regulations",
+  "url": "https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations"
+ },
+ {
+  "n": 40,
+  "key": "rd-fmcsa-passenger",
+  "title": "FMCSA: Hours of Service for Motor Carriers of Passengers",
+  "url": "https://www.fmcsa.dot.gov/safety/carrier-safety/hours-service-motor-carriers-passengers"
+ },
+ {
+  "n": 41,
+  "key": "rd-premier-guitar",
+  "title": "Premier Guitar (Freddy Villano): Eight Touring Pros' Backline Specs",
+  "url": "https://www.premierguitar.com/features/artist-features/backline-gear-for-the-pros"
+ },
+ {
+  "n": 42,
+  "key": "rd-scotsman",
+  "title": "The Scotsman: The cost of touring: how much could it cost a small band to tour the UK?",
+  "url": "https://www.scotsman.com/whats-on/arts-and-entertainment/touring-costs-for-uk-artists-example-2024-hidden-costs-4844737"
+ },
+ {
+  "n": 43,
+  "key": "rd-mu",
+  "title": "Musicians' Union: Touring in the EU: Post-Brexit Barriers for Musicians, Artists and Crew",
+  "url": "https://www.parliament.scot/-/media/files/committees/constitution-europe-external-affairs-and-culture-committee/musicians-union-written-submission-and-report.pdf"
+ },
+ {
+  "n": 44,
+  "key": "rd-billboard-rdb",
+  "title": "Billboard: Touring travel logistics: how tours come together (2024-08-22)",
+  "url": "https://www.billboard.com/pro/touring-travel-logistics-how-tours-come-together-rob-dellibovi-rdb-hospitality"
+ },
+ {
+  "n": 45,
+  "key": "rd-costar",
+  "title": "CoStar: U.S. hotels posted record-high average daily rate, revenue per available room in 2023",
+  "url": "https://www.costar.com/article/2000387758/us-hotels-posted-record-high-average-daily-rate-revenue-per-available-room-in-2023"
+ },
+ {
+  "n": 46,
+  "key": "rd-allegro",
+  "title": "Allegro, AFM Local 802 (Michael Chapin): On the Road",
+  "url": "https://www.local802afm.org/allegro/articles/on-the-road/"
+ },
+ {
+  "n": 47,
+  "key": "rd-mix",
+  "title": "Mix (Steve La Cerra): Mix Live Blog: Don't Sell Yourself Short",
+  "url": "https://www.mixonline.com/blog/mix-live-blog-dont-sell-yourself-short"
+ },
+ {
+  "n": 48,
+  "key": "rd-consequence",
+  "title": "Consequence via Yahoo (Wren Graves): Balance Sheet: Indie Veteran Patrick Holland Breaks Down Income and Expenses From Seven Concerts",
+  "url": "https://www.yahoo.com/entertainment/balance-sheet-indie-veteran-patrick-150008411.html"
+ },
+ {
+  "n": 49,
+  "key": "rd-altpress-pomplamoose",
+  "title": "Alternative Press: This band made $136,000 on a 28-day tour and still lost money (2014)",
+  "url": "https://www.altpress.com/?p=71178"
+ },
+ {
+  "n": 50,
+  "key": "rd-techcrunch",
+  "title": "TechCrunch (John Biggs): Pomplamoose Details The Cost Of Being An Indie Band",
+  "url": "https://techcrunch.com/2014/11/25/pomplamoose-details-the-cost-of-being-a-indie-band"
+ },
+ {
+  "n": 51,
+  "key": "rd-jalopnik-eras",
+  "title": "Jalopnik (Owen Bellwood): Taylor Swift's Eras Tour Takes An Estimated 90 Trucks To Travel America [UPDATE: It's Closer To 50]",
+  "url": "https://jalopnik.com/taylor-swift-needs-90-semis-to-haul-record-breaking-era-1850529044"
+ },
+ {
+  "n": 52,
+  "key": "rd-pollstar-crews",
+  "title": "Pollstar: Doing More With Less: Road Crews Contend With Labor Shortages, Frenetic Pace (Transportation Special)",
+  "url": "https://news.pollstar.com/2023/03/16/doing-more-with-less-road-crews-contend-with-labor-shortages-frenetic-pace-transportation-special/"
+ },
+ {
+  "n": 53,
+  "key": "rd-insurance-journal",
+  "title": "Insurance Journal (Frank Zuccarello): When it Comes to Today's Mega-Concerts, Insurance Takes the Spotlight",
+  "url": "https://www.insurancejournal.com/magazines/mag-features/2023/04/03/714319.htm"
+ },
+ {
+  "n": 54,
+  "key": "rd-hub",
+  "title": "HUB International: Music Tours & Festivals Insurance",
+  "url": "https://www.hubinternational.com/en-US/industries/entertainment-insurance/music-tours-and-festivals-insurance"
+ },
+ {
+  "n": 55,
+  "key": "rd-conversation",
+  "title": "The Conversation (Gabrielle Kielich): What roadies actually do and why they're indispensable to live music (2024-07-01)",
+  "url": "https://theconversation.com/what-roadies-actually-do-and-why-theyre-indispensable-to-live-music-232306"
+ },
+ {
+  "n": 56,
+  "key": "rd-musicrow",
+  "title": "MusicRow (Sarah Skates): Road Crew Key To Touring Success",
+  "url": "https://musicrow.com/2015/03/road-crew-key-to-touring-success/"
+ },
+ {
+  "n": 57,
+  "key": "rd-guardian-tm",
+  "title": "The Guardian via inkl (Dave Simpson): How to put on a mega gig: the tour manager's story (2015-08-14)",
+  "url": "https://www.inkl.com/news/how-to-put-on-a-mega-gig-the-tour-manager-s-story"
+ },
+ {
+  "n": 58,
+  "key": "rd-exclaim",
+  "title": "Exclaim! (Allison Outhit): Herding Cats: The Art of Tour Management",
+  "url": "https://exclaim.ca/music/article/herding_cats-_art_of_tour_management"
+ },
+ {
+  "n": 59,
+  "key": "rd-guardian-pm",
+  "title": "The Guardian via inkl (Dave Simpson): How to put on a mega gig: the production manager's story (2015-07-27)",
+  "url": "https://www.inkl.com/news/how-to-put-on-a-mega-gig-the-production-manager-s-story"
+ },
+ {
+  "n": 60,
+  "key": "rd-mi",
+  "title": "Musicians Institute: How to plan a live concert: a beginner's guide (show advance, stage plots, load-in)",
+  "url": "https://www.mi.edu/in-the-know/plan-live-concert-beginners-guide-show-advance-stage-plots-load/"
+ },
+ {
+  "n": 61,
+  "key": "rd-guardian-ld",
+  "title": "The Guardian via inkl (Dave Simpson): How to put on a mega gig: the lighting and show designer (2015-07-03)",
+  "url": "https://www.inkl.com/news/how-to-put-on-a-mega-gig-the-lighting-and-show-designer"
+ },
+ {
+  "n": 62,
+  "key": "rd-berklee-tech",
+  "title": "Berklee College of Music: What does a Concert Tech do?",
+  "url": "https://www.berklee.edu/careers/roles/concert-technician"
+ },
+ {
+  "n": 63,
+  "key": "rd-kqed",
+  "title": "KQED (Nastia Voynovskaya): The Fillmore Will Stop Taking a Cut of Artists' Merch Sales (2023-09-26)",
+  "url": "https://kqed.org/arts/13935406/fillmore-live-nation-on-road-again-touring-artists"
+ },
+ {
+  "n": 64,
+  "key": "rd-soundgirls",
+  "title": "SoundGirls (Karrie Keyes): Tour Manager Cheat Sheet",
+  "url": "https://soundgirls.org/tour-manager-cheat-sheet/"
+ },
+ {
+  "n": 65,
+  "key": "rd-nps",
+  "title": "National Park Service: A Day In The Life at Wolf Trap",
+  "url": "https://www.nps.gov/wotr/learn/historyculture/a-day-in-the-life-at-wolf-trap.htm"
+ },
+ {
+  "n": 66,
+  "key": "rd-bectu-london",
+  "title": "Bectu: London Live Events Network Rates Guidance 2025/26 (published 2025-06-27)",
+  "url": "https://union.bectu.org.uk/asset/F71178B0%2D9C4D%2D4C64%2DB91F68BAC12D5E04/"
+ },
+ {
+  "n": 67,
+  "key": "mer-billboard-merch",
+  "title": "Billboard: Merch fees, venues, artist reps: bands ripped off",
+  "url": "https://www.billboard.com/pro/merch-fees-venues-artist-reps-bands-ripped-off"
+ },
+ {
+  "n": 68,
+  "key": "mer-loudwire",
+  "title": "Loudwire: Why Do Venues Take Merch Cuts From Bands?",
+  "url": "https://loudwire.com/why-venues-take-merch-cuts-bands/"
+ },
+ {
+  "n": 69,
+  "key": "mer-hypebot-margins",
+  "title": "Hypebot: Musician's Guide to Merch Margins 2026",
+  "url": "https://www.hypebot.com/musicians-guide-to-merch-margins-2026.md"
+ },
+ {
+  "n": 70,
+  "key": "mer-aristake",
+  "title": "Ari's Take: How Much You Should Be Charging For Merch",
+  "url": "https://aristake.com/what-to-charge-for-merch/"
+ },
+ {
+  "n": 71,
+  "key": "mer-daysheets-merch",
+  "title": "daysheets: Merch (glossary)",
+  "url": "https://www.daysheets.com/glossary/merch"
+ },
+ {
+  "n": 72,
+  "key": "mer-rollingstone",
+  "title": "Rolling Stone: Artists Sound Off on Merch Sales Fight: 'It Feels Like You're Dealing With the Mob'",
+  "url": "https://au.rollingstone.com/music/music-news/laura-jane-grace-jeff-rosenstock-merch-venues-50480"
+ },
+ {
+  "n": 73,
+  "key": "mer-dmn",
+  "title": "Digital Music News: UMAW anti-merch-cut campaign",
+  "url": "https://www.digitalmusicnews.com/2022/11/21/umaw-anti-merch-cut-campaign/"
+ },
+ {
+  "n": 74,
+  "key": "mer-musicweek",
+  "title": "Music Week: Jack Savoretti backs FAC's 100% Venues campaign as petition launches on artists' merch income",
+  "url": "https://www.musicweek.com/public_html/index.php/live/read/jack-savoretti-backs-fac-s-100-venues-campaign-as-petition-launches-on-artists-merch-income/088189"
+ },
+ {
+  "n": 75,
+  "key": "mer-pollstar",
+  "title": "Pollstar: Beginning Of The End?: Artists Raise Merch Cut Fuss And A Change May Be Coming",
+  "url": "http://news.pollstar.com/2023/10/10/beginning-of-the-end-artists-raise-merch-cut-fuss-and-a-change-may-be-coming/"
+ },
+ {
+  "n": 76,
+  "key": "mer-metalinjection",
+  "title": "Metal Injection: Merch cuts: how to pay your fair share - an interview with KW Campol",
+  "url": "https://metalinjection.net/interviews/merch-cuts-how-to-pay-your-fair-share-an-interview-with-kw-campol"
+ },
+ {
+  "n": 77,
+  "key": "mer-musically-2022",
+  "title": "Music Ally: FAC highlights venues that don't charge commission on merch",
+  "url": "https://musically.com/2022/01/19/fac-highlights-venues-that-dont-charge-commission-on-merch/"
+ },
+ {
+  "n": 78,
+  "key": "mer-musically-mu",
+  "title": "Music Ally: Musicians' Union backs FAC's 100% Venues merch fees campaign",
+  "url": "https://musically.com/2023/02/15/musicians-union-backs-facs-100-venues-merch-fees-campaign/"
+ },
+ {
+  "n": 79,
+  "key": "mer-cmu",
+  "title": "CMU: FAC steps up its 100% Venues campaign against merch commissions",
+  "url": "https://completemusicupdate.com/fac-steps-up-its-100-venues-campaign-against-merch-commissions/"
+ },
+ {
+  "n": 80,
+  "key": "mer-nme",
+  "title": "NME: Live Nation drop merch cuts at US club venues",
+  "url": "https://www.nme.com/news/music/live-nation-drop-merch-cuts-at-us-club-venues-3504606"
+ },
+ {
+  "n": 81,
+  "key": "mer-mbw",
+  "title": "Music Business Worldwide: Live Nation scraps artist merch fees at its US club venues as part of new 'On the Road Again' program",
+  "url": "https://www.musicbusinessworldwide.com/live-nation-scraps-merch-seller-fees-at-its-us-clubs-as-part-of-new-on-the-road-again-program-with-willie-nelson"
+ },
+ {
+  "n": 82,
+  "key": "mer-mixmag",
+  "title": "Mixmag: Live Nation to 'cut merch and travel costs' for touring artists - but the move faces criticism",
+  "url": "https://mixmag.net/read/live-nation-criticised-over-new-on-the-road-again-scheme-touring-artists-news/"
+ },
+ {
+  "n": 83,
+  "key": "mer-livenation-2024",
+  "title": "Live Nation Entertainment: Live Nation's On The Road Again Has Supported 4,000+ Developing Artists & Will Continue Rolling Through 2024",
+  "url": "https://news.livenationentertainment.com/news/live-nations-on-the-road-again-has-supported-4000-developing-artists-will-continue-rolling-through-2024"
+ },
+ {
+  "n": 84,
+  "key": "mer-livenation-ar2024",
+  "title": "Live Nation Entertainment: 2024 Annual Report (shareholder letter and Form 10-K)",
+  "url": "https://investors.livenationentertainment.com/sec-filings/annual-reports/content/0001193125-25-094946/0001193125-25-094946.pdf"
+ },
+ {
+  "n": 85,
+  "key": "mer-billboard-riders",
+  "title": "Billboard: Artist tour riders: Michael Jackson to Taylor Swift, a history",
+  "url": "https://www.billboard.com/pro/artist-tour-riders-michael-jackson-taylor-swift-history"
+ },
+ {
+  "n": 86,
+  "key": "mer-wnyc",
+  "title": "WNYC Soundcheck: How To Be Smarter About... Tour Riders",
+  "url": "https://wnyc.org/story/how-to-be-smarter-about-tour-riders/"
+ },
+ {
+  "n": 87,
+  "key": "mer-thecurrent",
+  "title": "The Current: The sensational world of band riders and the not-so-glamorous reality",
+  "url": "https://www.thecurrent.org/feature/2015/08/06/the-sensational-world-of-band-riders-and-the-not-so-glamorous-reality"
+ },
+ {
+  "n": 88,
+  "key": "mer-daysheets-buyout",
+  "title": "daysheets: Buyout (touring)",
+  "url": "https://www.daysheets.com/glossary/buyout-touring"
+ },
+ {
+  "n": 89,
+  "key": "mer-daysheets-guestlist",
+  "title": "daysheets: Guest list",
+  "url": "https://www.daysheets.com/glossary/guest-list"
+ },
+ {
+  "n": 90,
+  "key": "mer-smithsonian",
+  "title": "Smithsonian Magazine: Why Did Van Halen Demand Concert Venues Remove Brown M&M's From the Menu?",
+  "url": "https://www.smithsonianmag.com/arts-culture/why-did-van-halen-demand-concert-venues-remove-brown-mms-from-the-menu-180982570/"
+ },
+ {
+  "n": 91,
+  "key": "mer-ucr",
+  "title": "Ultimate Classic Rock: David Lee Roth Explains Van Halen's 'No Brown M&M's' Rule",
+  "url": "https://ultimateclassicrock.com/david-lee-roth-van-halen-brown-mms-rule/"
+ },
+ {
+  "n": 92,
+  "key": "mer-aol",
+  "title": "People via AOL: Alex Van Halen Explains the Lore Behind Van Halen's 'No Brown M&M's' Rider",
+  "url": "https://www.aol.com/alex-van-halen-explains-lore-142845958.html"
+ },
+ {
+  "n": 93,
+  "key": "bor-lao-statement",
+  "title": "League of American Orchestras et al.: Artist Visa Statement of Concern (May 21, 2026)",
+  "url": "https://americanorchestras.org/wp-content/uploads/2026/07/Artist-Visa-Statement-of-Concern_May-2026.pdf"
+ },
+ {
+  "n": 94,
+  "key": "bor-afa-fees",
+  "title": "Artists from Abroad: Filing Fees",
+  "url": "https://www.artistsfromabroad.org/immigration-procedures/filing-fees/"
+ },
+ {
+  "n": 95,
+  "key": "bor-gov-visiting-creative",
+  "title": "GOV.UK: Visiting the UK as a creative professional from a non-visa national country",
+  "url": "https://www.gov.uk/guidance/visiting-the-uk-as-a-creative-professional-from-a-non-visa-national-country"
+ },
+ {
+  "n": 96,
+  "key": "bor-ra-2021",
+  "title": "Resident Advisor: Here's a handy guide on short-term EU work permits for UK musicians",
+  "url": "https://ra.co/news/74278"
+ },
+ {
+  "n": 97,
+  "key": "bor-irs-faq",
+  "title": "IRS: Frequently asked questions (FAQs) about foreign artist and athlete withholding",
+  "url": "https://www.irs.gov/node/8982"
+ },
+ {
+  "n": 98,
+  "key": "bor-gov-feu",
+  "title": "GOV.UK / HMRC: Pay tax on payments to foreign performers",
+  "url": "https://www.gov.uk/guidance/pay-tax-on-payments-to-foreign-performers"
+ },
+ {
+  "n": 99,
+  "key": "bor-npr-jock",
+  "title": "NPR (via WUSF): How the 'jock tax' eats away at the incomes of non-resident athletes and entertainers",
+  "url": "https://www.wusf.org/2023-06-13/how-the-jock-tax-eats-away-at-the-incomes-of-non-resident-athletes-and-entertainers"
+ },
+ {
+  "n": 100,
+  "key": "bor-uscis-o1",
+  "title": "USCIS: O-1 Visa: Individuals with Extraordinary Ability or Achievement",
+  "url": "https://uscis.gov/o-1"
+ },
+ {
+  "n": 101,
+  "key": "bor-fam-p",
+  "title": "US Department of State: 9 FAM 402.14 Athletes, Artists, and Entertainers - P Visas",
+  "url": "https://fam.state.gov/fam/09FAM/09FAM040214.html"
+ },
+ {
+  "n": 102,
+  "key": "bor-tamizdat-2025",
+  "title": "Tamizdat: New Delays, New Fees (2025)",
+  "url": "https://tamizdat.org/new-delays-new-fees-2025/"
+ },
+ {
+  "n": 103,
+  "key": "bor-afm-visa",
+  "title": "American Federation of Musicians: Need a Visa?",
+  "url": "https://www.afm.org/what-we-are-doing/travel-resources/need-a-visa/embed"
+ },
+ {
+  "n": 104,
+  "key": "bor-fr-feerule",
+  "title": "Federal Register (DHS/USCIS): U.S. Citizenship and Immigration Services Fee Schedule final rule, 89 FR 6194 (January 31, 2024; effective April 1, 2024)",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2024-01-31/html/2024-01427.htm"
+ },
+ {
+  "n": 105,
+  "key": "bor-fr-premium",
+  "title": "Federal Register (DHS/USCIS): Adjustment to Premium Processing Fees, 91 FR 1059 (January 12, 2026; effective March 1, 2026)",
+  "url": "https://www.federalregister.gov/documents/2026/01/12/2026-00321/adjustment-to-premium-processing-fees"
+ },
+ {
+  "n": 106,
+  "key": "bor-afa-interviews",
+  "title": "Artists from Abroad: Changes regarding visa receipts and consular interview process",
+  "url": "https://www.artistsfromabroad.org/site/news/changes-regarding-visa-receipts-and-consular-interview-process/"
+ },
+ {
+  "n": 107,
+  "key": "bor-bu-vif",
+  "title": "Boston University ISSO: Visa Integrity Fee",
+  "url": "https://www.bu.edu/isso/2026/05/19/visa-integrity-fee/"
+ },
+ {
+  "n": 108,
+  "key": "bor-npr-2026",
+  "title": "NPR: Some international artists are skipping U.S. tours. Others may follow suit",
+  "url": "https://npr.org/2026/07/14/nx-s1-5783845/visa-process-artists-us"
+ },
+ {
+  "n": 109,
+  "key": "bor-gov-creative-worker",
+  "title": "GOV.UK: Creative Worker visa (Temporary Work)",
+  "url": "https://www.gov.uk/creative-worker-visa"
+ },
+ {
+  "n": 110,
+  "key": "bor-gov-20-states",
+  "title": "GOV.UK: Visa-free short-term touring allowed in 20 Member States",
+  "url": "https://www.gov.uk/government/news/visa-free-short-term-touring-allowed-in-20-member-states"
+ },
+ {
+  "n": 111,
+  "key": "bor-nme-spain",
+  "title": "NME: UK musicians touring Spain deal achieved",
+  "url": "https://www.nme.com/news/music/uk-musicians-touring-spain-deal-achieved-brexit-3097288"
+ },
+ {
+  "n": 112,
+  "key": "bor-gov-eu-touring",
+  "title": "GOV.UK: Working, performing and touring in Europe - guidance for musical artists and accompanying staff",
+  "url": "https://www.gov.uk/guidance/working-performing-and-touring-in-europe-guidance-for-musicians-and-accompanying-staff"
+ },
+ {
+  "n": 113,
+  "key": "bor-gov-ees",
+  "title": "GOV.UK: EU Entry/Exit System",
+  "url": "https://www.gov.uk/guidance/eu-entryexit-system"
+ },
+ {
+  "n": 114,
+  "key": "bor-ukmusic-eu",
+  "title": "UK Music: Touring and working in the EU",
+  "url": "https://www.ukmusic.org/policy-campaigns/touring-and-working-in-the-eu/"
+ },
+ {
+  "n": 115,
+  "key": "bor-dcms-2026",
+  "title": "DCMS / Ipsos UK and Nordicity: The economic benefits of touring and impact of EU exit",
+  "url": "https://www.gov.uk/government/publications/the-economic-benefits-of-touring-and-impact-of-eu-exit/the-economic-benefits-of-touring-and-impact-of-eu-exit"
+ },
+ {
+  "n": 116,
+  "key": "bor-ircc-arts",
+  "title": "IRCC: International Mobility Program: Authorization to work without a work permit - Performing artists",
+  "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/temporary-residents/foreign-workers/work-without-permit/arts.html"
+ },
+ {
+  "n": 117,
+  "key": "bor-homeaffairs-408",
+  "title": "Australian Department of Home Affairs: Bringing someone for activities",
+  "url": "https://immi.homeaffairs.gov.au/visas/bringing-someone/bringing-for-activities"
+ },
+ {
+  "n": 118,
+  "key": "bor-homeaffairs-408ent",
+  "title": "Australian Department of Home Affairs: Temporary Activity visa (subclass 408) - Entertainment Activities stream (last updated November 5, 2026)",
+  "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-activity-408/entertainment-activities"
+ },
+ {
+  "n": 119,
+  "key": "bor-oneplanet-408",
+  "title": "One Planet Migration Law (Tina Nematian): Subclass 408 Entertainment Visa: When Performers Need It (July 29, 2026)",
+  "url": "https://oneplanetmigrationlaw.com.au/?p=4074"
+ },
+ {
+  "n": 120,
+  "key": "bor-cbp-carnet",
+  "title": "US Customs and Border Protection: ATA Carnet FAQs",
+  "url": "https://cbp.gov/trade/programs-administration/entry-summary/ata-carnet-faqs"
+ },
+ {
+  "n": 121,
+  "key": "bor-lao-cites",
+  "title": "League of American Orchestras (USFWS presentation): Musical Instrument Travel Rules for Protected Species",
+  "url": "https://americanorchestras.org/wp-content/uploads/2024/05/Musical-Instrument-Travel-Rules-for-Protected-Species_050724.pdf"
+ },
+ {
+  "n": 122,
+  "key": "bor-vla-jock",
+  "title": "Volunteer Lawyers for the Arts (Jacob Neukirch): The 'Jock Tax' and What Entertainers Need to Know",
+  "url": "https://vlaa.org/?p=9685"
+ },
+ {
+  "n": 123,
+  "key": "bor-iael-2016",
+  "title": "Dick Molenaar, IAEL: Touring and Taxation Domestically and Internationally",
+  "url": "https://repub.eur.nl/pub/93061/IAEL-2016-Touring-and-Taxation-publication-June-2016.pdf"
+ },
+ {
+  "n": 124,
+  "key": "dj-variety-forbes-2019",
+  "title": "Variety (via Yahoo Entertainment): Chainsmokers Dethrone Calvin Harris as World's Highest-Paid DJs",
+  "url": "https://www.yahoo.com/entertainment/chainsmokers-dethrone-calvin-harris-world-174654870.html"
+ },
+ {
+  "n": 125,
+  "key": "dj-mixmag-ims-2024",
+  "title": "Mixmag: Electronic artists were still paid less for gigs in 2023 despite industry growth, IMS Report finds",
+  "url": "https://mixmag.net/read/ims-business-report-2024-reveals-that-tech-house-still-leads-as-the-most-popular-electronic-genre-news"
+ },
+ {
+  "n": 126,
+  "key": "dj-mixmag-pirate-2024",
+  "title": "Mixmag: 29% of artists report decrease in gig fees, according to study",
+  "url": "https://mixmag.net/read/29-percent-artists-report-decrease-gig-fees-pirate-study-news"
+ },
+ {
+  "n": 127,
+  "key": "dj-mixmag-2015",
+  "title": "Mixmag: What DJs really earn",
+  "url": "https://mixmag.net/feature/what-djs-really-earn"
+ },
+ {
+  "n": 128,
+  "key": "dj-mixmag-2019",
+  "title": "Mixmag: Unhealthy scene - How sky-high DJ fees are crippling dance music",
+  "url": "https://mixmag.net/feature/unhealthy-scene-how-sky-high-dj-fees-are-crippling-dance-music"
+ },
+ {
+  "n": 129,
+  "key": "dj-gordo-2026",
+  "title": "Techno Airlines blog: 'Gross Is Not Net' - Gordo on What DJs Actually Take Home",
+  "url": "https://www.technoairlines.com/blog/gordo-gross-is-not-net-dj-fees"
+ },
+ {
+  "n": 130,
+  "key": "dj-variety-vegas-2017",
+  "title": "Variety (via Yahoo Entertainment): On the Heels of Lady Gaga, the Economics of Las Vegas Residencies Reach New Highs",
+  "url": "https://www.yahoo.com/entertainment/heels-lady-gaga-economics-las-140009603.html"
+ },
+ {
+  "n": 131,
+  "key": "dj-musictimes-harris-2015",
+  "title": "Music Times: Calvin Harris reportedly will earn $400,000 per gig with new Hakkasan deal",
+  "url": "https://www.musictimes.com/articles/25944/20150124/calvin-harris-reportedly-will-earn-400-000-per-gig-new-hakkasan-deal.htm"
+ },
+ {
+  "n": 132,
+  "key": "dj-thump-paradigm-2015",
+  "title": "THUMP (Vice): Paradigm partners now include the two biggest dance agencies",
+  "url": "https://develop.vice.com/en/article/paradigm-partners-now-include-the-two-biggest-dance-agencies/"
+ },
+ {
+  "n": 133,
+  "key": "dj-dmn-wasserman-2021",
+  "title": "Digital Music News: Wasserman Music launch",
+  "url": "https://www.digitalmusicnews.com/2021/04/21/wasserman-music-launch/"
+ },
+ {
+  "n": 134,
+  "key": "dj-ra-pro-2024",
+  "title": "Resident Advisor: RA Pro Newsletter - DJs vs Producers",
+  "url": "https://ra.co/news/81321"
+ },
+ {
+  "n": 135,
+  "key": "dj-ra-fees-2023",
+  "title": "Resident Advisor: 'Very risky budgets' - How rising DJ fees are reshaping the dance music economy",
+  "url": "https://ra.co/news/78323"
+ },
+ {
+  "n": 136,
+  "key": "dj-crs-svog",
+  "title": "Congressional Research Service: SBA Shuttered Venue Operators Grant Program (SVOG), R46689",
+  "url": "https://www.everycrsreport.com/reports/R46689.html"
+ },
+ {
+  "n": 137,
+  "key": "dj-rs-santigold",
+  "title": "Rolling Stone: Santigold Cancels North American Tour Citing Changing Industry and Artist Welfare",
+  "url": "https://www.rollingstone.com/music/music-news/santigold-north-american-tour-cancellation-1234600548/"
+ },
+ {
+  "n": 138,
+  "key": "dj-euronews-animal-collective",
+  "title": "Euronews: If Animal Collective can't make it work, who can? Touring is becoming too expensive for bands",
+  "url": "https://www.euronews.com/2022/10/12/if-animal-collective-cant-make-it-work-who-can-touring-is-becoming-too-expensive-for-bands"
+ },
+ {
+  "n": 139,
+  "key": "dj-musicradar-2022",
+  "title": "MusicRadar: Why more and more musicians are cancelling tours for mental health reasons",
+  "url": "https://www.musicradar.com/news/why-musicians-cancel-tours-mental-health"
+ },
+ {
+  "n": 140,
+  "key": "dj-billboard-fender",
+  "title": "Billboard (via Yahoo Entertainment): Sam Fender cancels remaining US dates",
+  "url": "https://www.yahoo.com/entertainment/sam-fender-cancels-remaining-u-125158737.html"
+ },
+ {
+  "n": 141,
+  "key": "dj-pollstar-parks",
+  "title": "Pollstar: Arlo Parks Cancels U.S. Dates Citing Deteriorating Mental Health",
+  "url": "https://news.pollstar.com/2022/09/19/arlo-parks-cancels-u-s-dates-citing-deteriorating-mental-health/"
+ },
+ {
+  "n": 142,
+  "key": "dj-nme-help-musicians",
+  "title": "NME: Musicians depression and anxiety study (Help Musicians UK)",
+  "url": "https://www.nme.com/news/music/musicians-depression-anxiety-study-1817274"
+ },
+ {
+  "n": 143,
+  "key": "dj-westminster-2016",
+  "title": "University of Westminster: Contract research shows musicians up to three times more likely to experience mental health issues",
+  "url": "https://www.westminster.ac.uk/business/business-improvement/case-studies/contract-research-shows-musicians-up-to-three-times-more-likely-to-experience-mental-health-issues"
+ },
+ {
+  "n": 144,
+  "key": "dj-dazed-73",
+  "title": "Dazed: 73 per cent of independent musicians experience mental illness, report says",
+  "url": "https://www.dazeddigital.com/music/article/44375/1/73-per-cent-of-independent-musicians-experience-mental-illness-report-says"
+ },
+ {
+  "n": 145,
+  "key": "dj-time-eras",
+  "title": "TIME: Taylor Swift's Eras Tour final numbers",
+  "url": "https://time.com/7199590/taylor-swift-eras-tour-final-numbers"
+ },
+ {
+  "n": 146,
+  "key": "dj-pollstar-eras",
+  "title": "Pollstar: Taylor Swift's 'Eras Tour' Smashes All-Time Touring Record, Surpasses $2 Billion",
+  "url": "https://news.pollstar.com/2024/12/09/taylor-swifts-eras-tour-sets-all-time-touring-record-breaking-2b/"
+ },
+ {
+  "n": 147,
+  "key": "dj-pollstar-thewrap-2025",
+  "title": "Pollstar x TheWrap: Live Entertainment in 2025 special report (PDF)",
+  "url": "https://static.pollstar.com/wp-content/uploads/2025/10/PollstarTheWrapSpecialReporti.pdf"
+ },
+ {
+  "n": 148,
+  "key": "dj-themusic-2026",
+  "title": "The Music: Aussie live music sector continues to plug into the global juggernaut",
+  "url": "https://themusic.com.au/industry/aussie-live-music-sector-continues-to-plug-into-the-global-juggernaut/cYDPZWRnZmk/09-01-26"
+ },
+ {
+  "n": 149,
+  "key": "dj-barrett-2026",
+  "title": "Barrett Media: Live music revenue plateaus after years of growth",
+  "url": "https://barrettmedia.com/2026/07/01/live-music-revenue-plateaus-after-years/"
+ },
+ {
+  "n": 150,
+  "key": "dj-lakes-abc-2026",
+  "title": "Lakes Media Network (ABC Audio): So far, Lady Gaga, BTS, Ed Sheeran are ruling the road in 2026",
+  "url": "https://www.lakesmedianetwork.com/ac/so-far-lady-gaga-bts-ed-sheeran-are-ruling-the-road-in-2026/"
+ },
+ {
+  "n": 151,
+  "key": "dj-niva-artsmidwest",
+  "title": "Arts Midwest: Lifting the curtain - new study puts the economics of indie venues center stage",
+  "url": "https://artsmidwest.org/resources/research-data/lifting-the-curtain-new-study-puts-the-economics-of-indie-venues-center-stage/"
+ },
+ {
+  "n": 152,
+  "key": "dj-niva-release",
+  "title": "NIVA: State of Live survey finds independent venues generated $153.1B in total economic output in 2024",
+  "url": "https://www.nivassoc.org/news/2025/nivas-state-of-live-survey-finds-independent-venues-generated-1531b-in-total-economic-output-across-us-in-2024-64-stages-struggling-with-unprofitability"
+ },
+ {
+  "n": 153,
+  "key": "dj-billboard-levy",
+  "title": "Billboard: UK live music fund donation milestone and ticket levy",
+  "url": "https://billboard.com/pro/uk-live-music-fund-donation-milestone-ticket-levy"
+ },
+ {
+  "n": 154,
+  "key": "dj-govuk-levy",
+  "title": "GOV.UK: Minister urges live music industry to introduce voluntary ticket levy to protect grassroots venues",
+  "url": "https://gov.uk/government/news/minister-urges-live-music-industry-to-introduce-voluntary-ticket-levy-to-protect-grassroots-venues"
+ },
+ {
+  "n": 155,
+  "key": "dj-mixmag-levy-2025",
+  "title": "Mixmag: UK ticket levy scheme has already contributed £500,000 to grassroots music",
+  "url": "https://mixmag.net/read/ticket-levy-scheme-uk-contributes-500000-grassroots-music-news"
+ },
+ {
+  "n": 156,
+  "key": "dj-musicradar-levy-2026",
+  "title": "MusicRadar: Minister's message to Live Nation over £1 arena and stadium levy",
+  "url": "https://www.musicradar.com/artists/shows-festivals/i-urge-them-to-reconsider-and-step-up-to-help-the-next-generation-of-talent-ministers-message-to-live-nations-dawdling-over-gbp1-arena-and-stadium-levy"
+ },
+ {
+  "n": 157,
+  "key": "dj-govuk-plan-2026",
+  "title": "GOV.UK (DCMS): Turn it up - our plan for music",
+  "url": "https://www.gov.uk/government/publications/turn-it-up-our-plan-for-music/turn-it-up-our-plan-for-music"
+ }
+]

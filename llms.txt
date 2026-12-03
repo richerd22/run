@@ -1,0 +1,42 @@
+# The Run: how touring works - booking, deals, settlement, vans and buses, merch cuts, riders, visas and taxes
+
+> An independent, cited field guide to how a tour works for musicians and DJs: who books it, guarantees and versus deals, settlement night, the van, the bus and the crew, merch cuts, riders, visas and taxes, and why touring got so hard.
+
+Independent cited field guide, 21,959 words, 157 sources, updated December 2026. Independent. Not affiliated with any artist, agency, promoter, venue, ticketing company or union. General information, not legal, tax, immigration or financial advice.
+
+## Sections
+- [How a tour comes together](https://run.cold.fyi/basics/): A tour is a chain of people who each take a percentage. The manager runs the career, the booking agent sells the dates, the promoter puts up the money and carries the risk, and the venue rents the room and sells the beer. Dates move from a loose hold to a signed confirm, usually with a radius clause attached, and at the top of the business one company, Live Nation, does a large share of the promoting, venue running and ticketing at once.
+- [The deal: guarantees, door deals and the versus](https://run.cold.fyi/money/): Every live deal answers one question - who eats the loss if nobody comes. A flat guarantee puts the risk on the promoter, a door deal puts it on the artist, and the versus deal and the percentage-after-expenses deal split it in ways that reward a full room. The customary back-end split after costs is 85/15 in the artist's favor, though the trade quotes 80/20 and 90/10 too.
+- [Settlement night](https://run.cold.fyi/settlement/): Settlement is the accounting after the last song, when the gross, the costs and the artist's pay are agreed, signed and paid. The sheet lists the box office, every show expense with a receipt, the deal math, any bonus and the merch split, and a missing receipt can hold the whole thing up. Out of a ticket's face value, fees, taxes, rights payments, the venue and the promoter all come off before the artist's team takes its commissions, and on one well-documented 2025 US reunion show the band kept about $10 of a $70 ticket.
+- [The van, the bus and the fly date](https://run.cold.fyi/road/): Getting a band from one city to the next is usually the biggest line in a tour budget, and since 2020 it has been the line most likely to blow up. A van is cheap and makes the band do the driving; a sleeper bus costs several times as much but drives through the night, under federal limits on how long its driver can work. Overseas acts add flights, rented backline, visas and insurance before the first show. Per diems are small and vary wildly, and nobody has published a reliable "typical" figure.
+- [The crew](https://run.cold.fyi/crew/): A club tour can run on four people who each do two jobs; an arena tour carries more than a hundred. The roles stay recognizable at every size: a tour manager who handles people and money, a production manager who handles gear and trucks, engineers for the room and the stage, a lighting tech, instrument techs, someone selling merch and someone driving. The tour manager's week is built on the advance, the day sheet and the schedule from load-in to load-out. Published crew pay is thin and mostly old, so every figure here carries its year.
+- [Merch and the venue cut](https://run.cold.fyi/merch/): On club and theater tours, the T-shirt table can be the difference between a tour that loses money and one that pays the band. Many venues keep a share of those sales, with reported rates running from about 15% to 35%, and arenas commonly cited at 20% to 25% or more. Since 2022, artist groups in the UK and North America have pushed venues to drop the cut, and in 2023 Live Nation stopped taking it at its US clubs. How much a band actually keeps depends on the rate, whether it is taken on gross or net, and who works the table.
+- [Riders: the tech rider, the hospitality rider and the brown M&Ms](https://run.cold.fyi/riders/): A rider is the list of requests attached to an artist's performance contract that the promoter or venue agrees to supply. The **technical rider** covers what the show needs to happen - sound, lights, backline, crew, a stage plot - and the **hospitality rider** covers food, drink and the dressing room. Most riders are dull, practical documents written to feed a band and crew for a long day, and hospitality costs come out of the show's gross before the artist's percentage is figured. The best-known clause in rider history, Van Halen's ban on brown M&M's, was by both David Lee Roth's and Alex Van Halen's accounts a test of whether anyone had read the rest.
+- [Visas, borders and taxes](https://run.cold.fyi/borders/): A foreign artist playing the US needs a petition approved before a visa can even be requested, and in 2026 that petition was taking most of a year unless someone paid $2,965 to speed it up. The UK lets many visiting performers in on a sponsor's certificate or a one-off paid invitation, while UK artists heading the other way have been third-party nationals in the EU since January 1, 2021, subject to each country's rules. Then the tax: the US holds back 30% of a foreign performer's gross, the UK withholds through its Foreign Entertainers Unit, and US states take their own share. Everything below is general information, not legal, tax or immigration advice, and every rule in it changes.
+- [How DJs tour: fly-ins, residencies and the weekend run](https://run.cold.fyi/djs/): A touring DJ travels light and fast - often three or four sets a weekend, with a bag of music where a band would need a van, a crew and a trailer. The money is usually a flat fee rather than a share of the door, and the headline number is gross: agent and manager can take around 35% before taxes and flights. At the very top, Las Vegas clubs were paying up to about $400,000 a night in the late 2010s, by press reports. Below the top, the fee can be a few hundred pounds, and plenty of producers DJ mainly because their records barely pay.
+- [Why touring got so hard, and who is still winning](https://run.cold.fyi/now/): Touring has split in two. The biggest tours set records - the Eras Tour grossed over $2 billion - while shows in rooms under 1,500 capacity sold fewer tickets per night in 2025 than the year before, and Pollstar describes club margins as "razor thin at best." After the 2020 shutdown and the US relief money that followed, artists ran into higher fuel, bus, hotel and freight costs, and a wave of them cancelled tours in 2022, some over money and some over their health. In the UK, 30 grassroots venues closed for good in 2025 alone, and the industry has been trying a voluntary £1 levy on arena and stadium tickets to keep the small rooms open.
+
+## Tools and data
+- Every kind of live music deal, explained: https://run.cold.fyi/deal-types/ (data https://run.cold.fyi/deals.json)
+- Touring visas and work permits by country: https://run.cold.fyi/visas/ (data https://run.cold.fyi/visas.json)
+- Every job on a tour, and what it pays: https://run.cold.fyi/jobs/ (data https://run.cold.fyi/crew.json)
+- https://run.cold.fyi/sections.json, https://run.cold.fyi/sources.json, https://run.cold.fyi/timeline.json
+- Everything on one page: https://run.cold.fyi/all/
+
+## Sister guides
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

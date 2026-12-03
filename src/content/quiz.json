@@ -1,0 +1,122 @@
+[
+ {
+  "q": "On a $2,000 versus 80% deal, the net door is $4,000. What does the artist take?",
+  "options": [
+   "$2,000",
+   "$3,200",
+   "$5,200",
+   "$6,000"
+  ],
+  "answer": 1,
+  "why": "The higher of the two, never both: 80% of $4,000 is $3,200, which beats the $2,000 guarantee. The example is Ari Herstand's.",
+  "section": "money"
+ },
+ {
+  "q": "On an 85/15 deal, what does the 85 refer to?",
+  "options": [
+   "The artist's share of money above the split point",
+   "The venue's share of the bar",
+   "The promoter's share of gross ticket sales",
+   "The share of tickets sold in advance"
+  ],
+  "answer": 0,
+  "why": "Once costs and the promoter's agreed profit are covered, 85% of what's left goes to the artist and 15% to the promoter.",
+  "section": "money"
+ },
+ {
+  "q": "What did David Lee Roth say the brown M&Ms clause was for?",
+  "options": [
+   "A joke on the band's manager",
+   "A test of whether the promoter read the rider closely",
+   "An allergy",
+   "A sponsorship deal"
+  ],
+  "answer": 1,
+  "why": "A brown M&M in the bowl meant the rider had not been read closely, so the crew should check the whole production. Others, including Smithsonian's Doug Mack, call it mostly marketing.",
+  "section": "riders"
+ },
+ {
+  "q": "Under US FMCSA rules, how many hours can a bus driver carrying passengers drive after 8 hours off?",
+  "options": [
+   "8",
+   "10",
+   "12",
+   "14"
+  ],
+  "answer": 1,
+  "why": "Up to 10 hours of driving, and no driving after 15 hours on duty.",
+  "section": "road"
+ },
+ {
+  "q": "How much does the US withhold from most fees paid to a nonresident performer?",
+  "options": [
+   "10%",
+   "15%",
+   "30%",
+   "50%"
+  ],
+  "answer": 2,
+  "why": "30% of gross, unless a Central Withholding Agreement replaces it with withholding on estimated net income.",
+  "section": "borders"
+ },
+ {
+  "q": "What does a radius clause stop an artist from doing?",
+  "options": [
+   "Playing within a set distance and time of a show or festival",
+   "Selling merch outside the venue",
+   "Using a different booking agent",
+   "Posting setlists online"
+  ],
+  "answer": 0,
+  "why": "Pollstar reported Lollapalooza's 2010 clause at 300 miles for five months.",
+  "section": "basics"
+ },
+ {
+  "q": "What did Billboard call a standard venue merch cut in 2024?",
+  "options": [
+   "5-10%",
+   "10-15%",
+   "20-25%",
+   "40-50%"
+  ],
+  "answer": 2,
+  "why": "Reported rates run from about 15% to 35%, and some artists reported up to 40% in 2023.",
+  "section": "merch"
+ },
+ {
+  "q": "What is an ATA carnet for?",
+  "options": [
+   "Selling merch abroad tax-free",
+   "Taking professional gear into another country temporarily without paying duties",
+   "A work visa for crew",
+   "Booking flights for a tour"
+  ],
+  "answer": 1,
+  "why": "It covers equipment in more than 100 countries and territories for a year, and never covers merch for sale.",
+  "section": "borders"
+ },
+ {
+  "q": "What is a meal buyout?",
+  "options": [
+   "A band buying the venue's food",
+   "Cash from the promoter in place of catering",
+   "A fine for missing soundcheck",
+   "The headliner paying the support act"
+  ],
+  "answer": 1,
+  "why": "Buyouts replace something the promoter would provide with cash, agreed in advance and reconciled at settlement.",
+  "section": "riders"
+ },
+ {
+  "q": "The UK's voluntary ticket levy adds how much per arena and stadium ticket for grassroots venues?",
+  "options": [
+   "50p",
+   "£1",
+   "£5",
+   "£10"
+  ],
+  "answer": 1,
+  "why": "£1 per ticket on shows over 5,000 capacity, paid into the LIVE Trust. The July 2026 music plan kept it voluntary.",
+  "section": "now"
+ }
+]

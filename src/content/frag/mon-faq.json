@@ -1,0 +1,37 @@
+[
+ {
+  "q": "What is a versus deal in concert booking?",
+  "a": "A versus deal pays the artist the higher of a guarantee or a percentage of the receipts, written like \"$5,000 versus 80% of net.\" The two numbers never add together: in Ari Herstand's example of $2,000 versus 80% of a $4,000 door, the artist takes $3,200.",
+  "section": "money"
+ },
+ {
+  "q": "What is an 85/15 split for concerts?",
+  "a": "It is the customary back-end split on a percentage-after-expenses deal: once show costs and the promoter's agreed profit are covered, 85% of the remaining money goes to the artist and 15% to the promoter. Splits of 80/20 and 90/10 are also quoted.",
+  "section": "money"
+ },
+ {
+  "q": "Guarantee vs door deal - which carries more risk for a band?",
+  "a": "Under a guarantee the promoter carries the risk and owes the fee whatever sells. Under a door deal there is no guarantee, so the artist's pay depends entirely on the door, typically 70% to 85% of ticket revenue.",
+  "section": "money"
+ },
+ {
+  "q": "What is a split point?",
+  "a": "The split point is the gross at which show costs plus the promoter's agreed profit are covered. In a SAGE textbook example, $73,535 in costs plus $11,030 profit gives an $84,565 split point, and the money above it is split 85/15.",
+  "section": "money"
+ },
+ {
+  "q": "What happens at settlement after a show?",
+  "a": "After the box office closes, the promoter's side and the artist's tour manager (or, on bigger tours, a tour accountant) agree the gross box office, the show expenses and the artist's pay. Every expense needs a receipt or the settlement can be delayed, and some contracts allow up to 30 days for the final payment.",
+  "section": "settlement"
+ },
+ {
+  "q": "How much of a concert ticket goes to the artist?",
+  "a": "It depends on the deal. On one 2025 US reunion show by Something Corporate, the band kept about $10 of a $70 ticket after fees, show costs, management and travel; the Guardian's general guide leaves about 50% to 70% of gross to divide between act and promoter after fixed costs.",
+  "section": "settlement"
+ },
+ {
+  "q": "What is on a concert settlement sheet?",
+  "a": "The artist, date, city and venue, the artist fee, budgeted and actual expenses with receipts, the gross box office receipts, any bonuses and the merch split.",
+  "section": "settlement"
+ }
+]

@@ -1,0 +1,135 @@
+[
+ {
+  "permit": "O-1B",
+  "country": "US",
+  "who": "Individual artist of extraordinary ability",
+  "cost": "I-129 O petition $530 / $830 / $1,655 by filer type (since April 1, 2024)",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2024-01-31/html/2024-01427.htm"
+ },
+ {
+  "permit": "O-2",
+  "country": "US",
+  "who": "Essential crew accompanying an O-1 artist",
+  "cost": "I-129 O petition $530 / $830 / $1,655 by filer type (since April 1, 2024)",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2024-01-31/html/2024-01427.htm"
+ },
+ {
+  "permit": "P-1B",
+  "country": "US",
+  "who": "Members of an internationally recognized group",
+  "cost": "I-129 P petition $510 / $810 / $1,615 by filer type (since April 1, 2024)",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2024-01-31/html/2024-01427.htm"
+ },
+ {
+  "permit": "P-2",
+  "country": "US",
+  "who": "Artists in a reciprocal exchange program",
+  "cost": "I-129 P petition $510 / $810 / $1,615 by filer type (since April 1, 2024)",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2024-01-31/html/2024-01427.htm"
+ },
+ {
+  "permit": "P-3",
+  "country": "US",
+  "who": "Artists presenting a culturally unique art form",
+  "cost": "I-129 P petition $510 / $810 / $1,615 by filer type (since April 1, 2024)",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2024-01-31/html/2024-01427.htm"
+ },
+ {
+  "permit": "Premium processing (I-907)",
+  "country": "US",
+  "who": "Any O or P petition wanting a faster decision",
+  "cost": "$2,965 per petition (from March 1, 2026)",
+  "source_url": "https://www.federalregister.gov/documents/2026/01/12/2026-00321/adjustment-to-premium-processing-fees"
+ },
+ {
+  "permit": "AFM consultation letter",
+  "country": "US",
+  "who": "Foreign musicians' O and P petitions",
+  "cost": "$300 regular / $450 expedited (from January 5, 2026) / $550 super expedited",
+  "source_url": "https://www.afm.org/what-we-are-doing/travel-resources/need-a-visa/embed"
+ },
+ {
+  "permit": "Central Withholding Agreement",
+  "country": "US",
+  "who": "Foreign performers seeking withholding on net instead of 30% of gross",
+  "cost": "",
+  "source_url": "https://www.irs.gov/node/8982"
+ },
+ {
+  "permit": "Creative Worker visa",
+  "country": "UK",
+  "who": "Musicians, actors, dancers, film crew with a CoS; up to 12 months",
+  "cost": "£340 plus health surcharge usually £1,035 a year (GOV.UK, last updated October 17, 2024)",
+  "source_url": "https://www.gov.uk/creative-worker-visa"
+ },
+ {
+  "permit": "Creative Worker concession",
+  "country": "UK",
+  "who": "Non-visa nationals with a CoS; up to 3 months",
+  "cost": "None for the performer; the sponsor may pay for the certificate (GOV.UK, last updated July 24, 2024)",
+  "source_url": "https://www.gov.uk/guidance/visiting-the-uk-as-a-creative-professional-from-a-non-visa-national-country"
+ },
+ {
+  "permit": "Permitted Paid Engagement",
+  "country": "UK",
+  "who": "Invited full-time professionals; up to 30 days",
+  "cost": "None for non-visa nationals (GOV.UK, last updated July 24, 2024)",
+  "source_url": "https://www.gov.uk/guidance/visiting-the-uk-as-a-creative-professional-from-a-non-visa-national-country"
+ },
+ {
+  "permit": "Foreign Entertainers Unit withholding",
+  "country": "UK",
+  "who": "Payers of non-resident performers",
+  "cost": "",
+  "source_url": "https://www.gov.uk/guidance/pay-tax-on-payments-to-foreign-performers"
+ },
+ {
+  "permit": "Visa-free short-term touring (20 states, 2021)",
+  "country": "EU",
+  "who": "UK artists, conditions vary by country",
+  "cost": "",
+  "source_url": "https://www.gov.uk/government/news/visa-free-short-term-touring-allowed-in-20-member-states"
+ },
+ {
+  "permit": "ETIAS",
+  "country": "EU (Schengen)",
+  "who": "UK visitors, expected from autumn 2026, start date to be announced",
+  "cost": "€20 (GOV.UK, last updated April 10, 2026)",
+  "source_url": "https://www.gov.uk/guidance/eu-entryexit-system"
+ },
+ {
+  "permit": "R186(g) work-permit exemption",
+  "country": "Canada",
+  "who": "Performers on limited engagements, DJs, essential crew",
+  "cost": "",
+  "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/temporary-residents/foreign-workers/work-without-permit/arts.html"
+ },
+ {
+  "permit": "Temporary Activity visa (subclass 408)",
+  "country": "Australia",
+  "who": "Performers, entertainers, directors, producers; Entertainment Activities stream stays up to 2 years",
+  "cost": "",
+  "source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-activity-408/entertainment-activities"
+ },
+ {
+  "permit": "ATA carnet",
+  "country": "100+ countries",
+  "who": "Professional equipment crossing borders temporarily (not merch)",
+  "cost": "UK fees can exceed £400 before deposits (UK Music, reported 2026)",
+  "source_url": "https://www.ukmusic.org/policy-campaigns/touring-and-working-in-the-eu/"
+ },
+ {
+  "permit": "Musical Instrument Certificate (CITES)",
+  "country": "UK",
+  "who": "Instruments containing protected species",
+  "cost": "Free (3-year validity)",
+  "source_url": "https://www.gov.uk/guidance/working-performing-and-touring-in-europe-guidance-for-musicians-and-accompanying-staff"
+ },
+ {
+  "permit": "Musical instrument certificate (CITES)",
+  "country": "US",
+  "who": "One instrument traveling with its owner, up to 3 years",
+  "cost": "",
+  "source_url": "https://americanorchestras.org/wp-content/uploads/2024/05/Musical-Instrument-Travel-Rules-for-Protected-Species_050724.pdf"
+ }
+]

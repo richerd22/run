@@ -1,0 +1,9 @@
+# The Run
+
+In 2025 the average stadium show in Pollstar's count grossed $7.11 million. The average show in a room of 750 or fewer grossed $10,627, down 18.6% over three years.[^bas-pollstar-ye25] Both numbers come out of the same machine. Somebody held a date, somebody sent an offer, somebody signed it, and at the end of the night somebody sat down with the receipts and worked out who got paid what.
+
+The machine runs thinner than the grosses suggest. Live Nation, which promoted about 55,000 events that year, took in $20.9 billion from concerts, 83% of its revenue, and turned it into $687.1 million of adjusted operating income. Its ticketing business made $1.13 billion of the same measure on $3.1 billion of revenue.[^bas-ln-fy25][^bas-ln-10k] At the other end of the scale, 53% of UK grassroots music venues made no profit in 2025, and 175 towns and cities, home to about 25 million people, no longer get regular touring shows.[^bas-mvt-2025] In 2022 Santigold called off a North American tour, citing among other things the cost of gas, buses, hotels and flights, and said she "can't make it work."[^bas-santigold]
+
+What follows is the working knowledge behind a tour, roughly in the order it gets used. Who books it and what each person takes. The deals - guarantees, versus deals, door splits, the back end - and what happens at [settlement](/settlement/) once the house lights come up. The [van, the bus and the fly date](/road/). The [crew](/crew/) and what they cost. [Merch](/merch/) and the cut a venue asks for. [Riders](/riders/), technical and hospitality. [Visas, borders and taxes](/borders/). How [DJs](/djs/) tour, which runs on its own rails. And [why so many artists say the road stopped paying](/now/).
+
+It starts months out, with a hold on a date nobody has agreed to yet.[^bas-sage]

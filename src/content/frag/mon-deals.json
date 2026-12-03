@@ -1,0 +1,86 @@
+[
+ {
+  "deal": "Flat guarantee",
+  "also": "",
+  "how": "The artist is paid a set fee whatever the box office does. The promoter keeps any upside and covers any loss.",
+  "risk": "Promoter",
+  "source_url": "https://www.inkl.com/news/where-concert-ticket-money-goes-who-s-getting-rich-off-live-music-s-golden-age"
+ },
+ {
+  "deal": "Festival fee",
+  "also": "",
+  "how": "Live Nation's filing says festival artist fees are typically fixed guarantees.",
+  "risk": "Promoter",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1335258/000133525826000009/lyv-20251231.htm"
+ },
+ {
+  "deal": "Guarantee plus percentage",
+  "also": "Guaranteed minimum plus a percentage",
+  "how": "A guaranteed minimum fee, plus a percentage of the take above it.",
+  "risk": "Mostly promoter",
+  "source_url": "https://www.inkl.com/news/where-concert-ticket-money-goes-who-s-getting-rich-off-live-music-s-golden-age"
+ },
+ {
+  "deal": "Versus deal",
+  "also": "",
+  "how": "The artist is paid the higher of a guarantee or a percentage, written like \"$5,000 versus 80% of net.\"",
+  "risk": "Shared: promoter below the guarantee, artist gets the upside",
+  "source_url": "https://prism.fm/blog/event-management-software/how-event-talent-buying-works/"
+ },
+ {
+  "deal": "Door deal",
+  "also": "Percentage of the door",
+  "how": "No guarantee; the artist takes a share of ticket revenue, typically 70% to 85%.",
+  "risk": "Artist",
+  "source_url": "https://prism.fm/blog/event-management-software/how-event-talent-buying-works/"
+ },
+ {
+  "deal": "Door split from dollar one",
+  "also": "70/30 door",
+  "how": "Ari Herstand's example: 100 tickets at $10 is a $1,000 gross, split $700 to the artist and $300 to the venue.",
+  "risk": "Artist",
+  "source_url": "https://aristake.com/?p=1102496"
+ },
+ {
+  "deal": "Threshold door deal",
+  "also": "",
+  "how": "Herstand's LA and New York example: nothing until 25 paid, then 65% of the door. At 25 tickets at $10 the artist takes $162.50.",
+  "risk": "Artist",
+  "source_url": "https://aristake.com/?p=1102496"
+ },
+ {
+  "deal": "Room rental",
+  "also": "",
+  "how": "The act rents the room, in Herstand's example for $2,000, and keeps what it sells.",
+  "risk": "Artist",
+  "source_url": "https://aristake.com/?p=1102496"
+ },
+ {
+  "deal": "Percentage after expenses",
+  "also": "85/15, back end",
+  "how": "After show costs and an agreed promoter profit, the overage is customarily split 85% artist, 15% promoter.",
+  "risk": "Shared",
+  "source_url": "https://us.sagepub.com/sites/default/files/upm-assets/101854_book_item_101854.pdf"
+ },
+ {
+  "deal": "Split point",
+  "also": "",
+  "how": "Show costs plus promoter profit; in a textbook example $73,535 plus $11,030 gives an $84,565 split point.",
+  "risk": "Artist, if the show never reaches it",
+  "source_url": "https://us.sagepub.com/sites/default/files/upm-assets/101854_book_item_101854.pdf"
+ },
+ {
+  "deal": "Bonus",
+  "also": "",
+  "how": "Extra pay for passing a sales level or doing more than contracted, such as an extra set.",
+  "risk": "Promoter pays only if triggered",
+  "source_url": "https://prism.fm/blog/venue-insights/concert-venue-settlement-best-practices/"
+ },
+ {
+  "deal": "Head-count pay",
+  "also": "",
+  "how": "NPR found small clubs in 2011 that polled people at the door and paid each band by how many came for it.",
+  "risk": "Artist",
+  "source_url": "https://www.npr.org/sections/therecord/2011/04/07/134851302/the-concert-ticket-food-chain-where-your-money-goes"
+ }
+]

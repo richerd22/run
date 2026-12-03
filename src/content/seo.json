@@ -1,0 +1,87 @@
+{
+ "title": "The Run: how touring works - booking, deals, settlement, vans and buses, merch cuts, riders, visas and taxes",
+ "description": "An independent, cited field guide to how a tour works for musicians and DJs: who books it, guarantees and versus deals, settlement night, the van, the bus and the crew, merch cuts, riders, visas and taxes, and why touring got so hard.",
+ "paths": [
+  {
+   "who": "Booking your first run",
+   "title": "The deal",
+   "blurb": "Who takes what, how offers work and what happens at settlement.",
+   "slugs": [
+    "basics",
+    "money",
+    "settlement"
+   ]
+  },
+  {
+   "who": "Out on the road",
+   "title": "The van and the crew",
+   "blurb": "Vans, buses, fly dates, per diems and every job on a crew.",
+   "slugs": [
+    "road",
+    "crew",
+    "riders"
+   ]
+  },
+  {
+   "who": "Going international",
+   "title": "The border",
+   "blurb": "Visas, carnets and withholding tax, country by country.",
+   "slugs": [
+    "borders",
+    "merch"
+   ]
+  },
+  {
+   "who": "Wondering where the money went",
+   "title": "The state of the road",
+   "blurb": "Merch cuts, DJs and fly-ins, and why touring got so hard.",
+   "slugs": [
+    "merch",
+    "djs",
+    "now"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a versus deal in concert booking?",
+   "a": "A versus deal pays the artist the higher of a guarantee or a percentage of the receipts, written like \"$5,000 versus 80% of net.\" The two numbers never add together: in Ari Herstand's example of $2,000 versus 80% of a $4,000 door, the artist takes $3,200."
+  },
+  {
+   "q": "How much does a booking agent take from a band?",
+   "a": "Published figures differ. A 2004 KCRW commentary said 10 percent; the Recording Academy's careers page gives both 10-20% and about 10-15%. California requires a talent agency licence but sets no commission cap on its licensing page. New York's General Business Law caps a licensed agency's fee for a single theatrical engagement at 10%, and at 20% for orchestras and opera and concert work."
+  },
+  {
+   "q": "What happens at settlement after a show?",
+   "a": "After the box office closes, the promoter's side and the artist's tour manager (or, on bigger tours, a tour accountant) agree the gross box office, the show expenses and the artist's pay. Every expense needs a receipt or the settlement can be delayed, and some contracts allow up to 30 days for the final payment."
+  },
+  {
+   "q": "How much does it cost to rent a tour bus per day?",
+   "a": "A US van rental company's 2026 model prices a sleeper coach at $1,200 a day plus $1.50 a mile, before a $400-a-day driver, day rooms, deadhead and generator. In 2022 the band Cold reported its bus rising from $800 to $1,500 a day. Figures vary by season, routing and vehicle."
+  },
+  {
+   "q": "How much do venues take from band merch sales?",
+   "a": "Reported rates run from about 15% to 35%, and Billboard called 20-25% standard in 2024, with Madison Square Garden at 30% plus card fees. Some artists reported cuts up to 40% in 2023, and card fees of about 5% are sometimes passed on as well."
+  },
+  {
+   "q": "How much does an O-1 or P-1 visa cost for a band touring the US?",
+   "a": "Since April 1, 2024 the I-129 petition costs $530 to $1,655 for an O and $510 to $1,615 for a P, depending on whether the filer is a nonprofit or union, a small employer or anyone else. Premium processing adds $2,965 per petition from March 1, 2026, and the AFM consultation letter starts at $300."
+  },
+  {
+   "q": "How much does a DJ get paid per gig?",
+   "a": "Mixmag's 2015 UK model put a touring global DJ at £2,000 to £5,000 a show and an up-and-coming national DJ at £250 to £2,500, with local residents around £100 a night. At the very top, Variety reported in 2017 that leading DJs could earn up to $400,000 a night in Las Vegas. Agent and manager commissions come out of the fee."
+  },
+  {
+   "q": "Why are bands cancelling tours?",
+   "a": "In 2022 artists including Santigold and Animal Collective cancelled over higher fuel, bus, hotel, flight and shipping costs, while others including Sam Fender and Arlo Parks cancelled for their mental health."
+  },
+  {
+   "q": "Why did Van Halen ban brown M&Ms?",
+   "a": "David Lee Roth said the clause was buried in a long technical rider as a test: a brown M&M meant the promoter hadn't read closely, so the crew should check the whole production. Alex Van Halen's 2024 memoir says the riders were mainly about safety. Smithsonian's Doug Mack argues the clause was mostly marketing."
+  },
+  {
+   "q": "What does a tour manager do?",
+   "a": "A tour manager sits between the artist, the crew and the promoter, handling flights, hotels, food and crises. The job also covers advancing shows, keeping the tour book and settling the money with the promoter after each show."
+  }
+ ]
+}
