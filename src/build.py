@@ -357,11 +357,15 @@ def article_ld(title, desc, path):
             "isPartOf": {"@type": "CreativeWork", "name": f"{NAME}: how touring works", "url": SITE + "/"}}
 
 
+def _fnc(t):
+    return re.sub(r'</sup>(\s*)<sup class="fn">(?!<span class="fc")', lambda m: '</sup>' + m.group(1) + '<sup class="fn"><span class="fc" aria-hidden="true">,</span>', t)
+
+
 def write(rel, text):
     p = os.path.join(OUT, rel)
     os.makedirs(os.path.dirname(p) or OUT, exist_ok=True)
     if str(rel).endswith(".html"):
-        text = meta_pixel.inject(text, META_PIXEL)[0]
+        text = _fnc(meta_pixel.inject(text, META_PIXEL)[0])
     open(p, "w", encoding="utf-8").write(text)
 
 
