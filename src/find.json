@@ -1,0 +1,112 @@
+{
+ "name": "The Run",
+ "titles": {
+  "road": "Tour vans, buses and fly dates: what the road costs",
+  "settlement": "How concert settlement works on the night",
+  "money": "Concert deals explained: guarantee, versus, door deal, 85/15",
+  "borders": "Touring visas, borders and taxes for musicians",
+  "crew": "Who is on a touring crew, and what they do",
+  "basics": "How a concert tour is booked and routed",
+  "now": "Why touring got so hard, and who is still winning",
+  "merch": "Tour merch: margins and the venue cut",
+  "djs": "How DJs tour: fees, fly-ins and Las Vegas residencies"
+ },
+ "noticed": [
+  [
+   "Somebody took out the brown ones",
+   "/riders/#why-did-van-halen-ban-brown-m-amp-ms"
+  ],
+  [
+   "They canceled the whole tour",
+   "/now/#why-did-artists-cancel-tours-in-2022"
+  ],
+  [
+   "The shirt is $45",
+   "/merch/#what-does-a-band-t-shirt-cost-to-make-and-what-does-it-sell-for"
+  ],
+  [
+   "They skipped my city",
+   "/basics/#what-is-a-radius-clause"
+  ],
+  [
+   "The headliner flew in and flew out",
+   "/road/#what-is-a-fly-date"
+  ],
+  [
+   "Six trucks for one night",
+   "/road/#how-many-trucks-does-a-stadium-tour-use"
+  ],
+  [
+   "Where do they sleep?",
+   "/road/#where-does-a-touring-band-sleep"
+  ],
+  [
+   "The show sold out and they lost money",
+   "/road/#what-did-one-band-s-us-tour-actually-cost"
+  ],
+  [
+   "The British band got stopped at the border",
+   "/borders/#who-needs-a-visa-to-play-a-show-in-the-us"
+  ],
+  [
+   "The DJ got paid how much?",
+   "/djs/#how-much-do-the-biggest-djs-earn"
+  ],
+  [
+   "That guy with the laminate runs everything",
+   "/crew/#what-does-a-tour-manager-do"
+  ],
+  [
+   "My ticket was $90, who got it?",
+   "/settlement/#where-does-the-money-from-a-concert-ticket-go"
+  ]
+ ],
+ "headings": {
+  "crew": {
+   "who-drives": "Who drives the tour bus and trucks?",
+   "who-runs-the-lights": "Who runs the lights on a tour?",
+   "who-sells-the-merch": "Who sells the merch on a tour?"
+  },
+  "settlement": {
+   "how-big-is-a-typical-gross": "How big is a typical concert gross?",
+   "how-thin-are-the-margins-in-the-room": "How thin are a concert promoter's margins?"
+  },
+  "now": {
+   "what-happens-next": "What happens to touring next?"
+  },
+  "basics": {
+   "how-does-an-offer-travel": "How does a show offer get to the artist?"
+  }
+ },
+ "also": {
+  "basics": {
+   "what-is-a-radius-clause": "why not playing my city near"
+  }
+ },
+ "nextdoor": {
+  "riders": [
+   {
+    "at": "why-did-van-halen-ban-brown-m-amp-ms",
+    "name": "The Rider",
+    "url": "https://rider.cold.fyi/history/#why-did-van-halen-ban-brown-m-amp-m-s",
+    "text": "Why did Van Halen ban brown M&M's?"
+   }
+  ],
+  "merch": [
+   {
+    "at": "why-do-venues-take-a-cut-of-merch",
+    "name": "The Merch",
+    "url": "https://merch.cold.fyi/cut/#how-much-do-venues-take-from-merch-sales",
+    "text": "How much do venues take from merch sales?"
+   }
+  ],
+  "basics": [
+   {
+    "at": "what-is-a-radius-clause",
+    "name": "The Wristband",
+    "url": "https://wristband.cold.fyi/lineup/#what-is-a-radius-clause",
+    "text": "What is a radius clause?"
+   }
+  ]
+ }
+}

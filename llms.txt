@@ -40,3 +40,6 @@ Independent cited field guide, 21,959 words, 157 sources, updated December 2026.
 - https://streetcode.cold.fyi/ - Street Code: every mark on the street
 - https://works.cold.fyi/ - How a City Works: the systems under every street
 - https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag
+
+## Search data
+- Every passage with its heading, link and plain text: https://run.cold.fyi/finds.json
